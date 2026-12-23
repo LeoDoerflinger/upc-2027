@@ -1,0 +1,3453 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#F5F2EB" id="meta-theme-color">
+  <title>Cuaderno de Ingreso UPC 2027: Fechas, Checklist y Planes</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231A1816'/%3E%3Crect x='3' y='3' width='58' height='58' rx='9.5' fill='none' stroke='%23E57A61' stroke-width='2'/%3E%3Ctext x='32' y='39' text-anchor='middle' font-family='Georgia,serif' font-size='22' font-weight='700' fill='%23F5F2EB'%3EU27%3C/text%3E%3C/svg%3E">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,500;6..72,600;6..72,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #F5F2EB;
+      --surface: #FCFBF8;
+      --surface-muted: #ECE7DD;
+      --surface-done: #EFECE4;
+      --text: #1A1816;
+      --text-secondary: #4F4A43;
+      --text-done: #59534B;
+      --border: #D5CEC2;
+      --border-strong: #7A7267;
+
+      --accent: #9E341E;
+      --accent-hover: #7F2816;
+      --accent-contrast: #FCFBF8;
+      --accent-soft: #F7EAE6;
+      --accent-soft-text: #7F2816;
+      --accent-soft-border: #B85A44;
+      --focus-ring: #9E341E;
+
+      --radius-sm: 4px;
+      --radius-md: 8px;
+      --radius-lg: 12px;
+      --shadow-card: 0 1px 2px rgba(26, 24, 22, 0.06);
+
+      --font-serif: "Newsreader", Georgia, "Times New Roman", serif;
+      --font-sans: "Plus Jakarta Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
+      --font-mono: "JetBrains Mono", Consolas, "Courier New", monospace;
+    }
+
+    html[data-theme="dark"] {
+      --bg: #151412;
+      --surface: #1E1C19;
+      --surface-muted: #282521;
+      --surface-done: #181715;
+      --text: #EFECE6;
+      --text-secondary: #B8B1A6;
+      --text-done: #A39B8E;
+      --border: #38342E;
+      --border-strong: #8E8679;
+
+      --accent: #E57A61;
+      --accent-hover: #F0937D;
+      --accent-contrast: #151412;
+      --accent-soft: #2E1D19;
+      --accent-soft-text: #F7C6B9;
+      --accent-soft-border: #B85A44;
+      --focus-ring: #E57A61;
+
+      --shadow-card: 0 2px 6px rgba(0, 0, 0, 0.32);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+
+    body {
+      margin: 0;
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: var(--font-sans);
+      font-size: 16px;
+      line-height: 1.55;
+      overflow-x: hidden;
+    }
+
+    a[href],
+    button,
+    summary,
+    select,
+    label[for],
+    input[type="checkbox"] {
+      cursor: pointer;
+    }
+
+    button:disabled,
+    input:disabled {
+      cursor: not-allowed;
+      opacity: 0.5;
+    }
+
+    :focus-visible {
+      outline: 3px solid var(--focus-ring);
+      outline-offset: 2px;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    a:hover {
+      color: var(--accent-hover);
+    }
+
+    a:active {
+      opacity: 0.85;
+    }
+
+    code, .mono {
+      font-family: var(--font-mono);
+      font-size: 0.86em;
+      background-color: var(--surface-muted);
+      color: var(--text);
+      padding: 0.12em 0.38em;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      overflow-wrap: anywhere;
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 0;
+      z-index: 1000;
+      background: var(--accent);
+      color: var(--accent-contrast);
+      padding: 0.75rem 1.2rem;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .skip-link:focus {
+      left: 0.75rem;
+      top: 0.75rem;
+      border-radius: var(--radius-sm);
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 1.25rem;
+    }
+
+    .site-header {
+      background-color: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 1.6rem 0 1.35rem;
+    }
+
+    .header-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      align-items: start;
+      gap: 1.25rem;
+    }
+
+    h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(1.6rem, 2.8vw, 2.25rem);
+      line-height: 1.18;
+      letter-spacing: -0.01em;
+      margin: 0 0 0.45rem;
+      color: var(--text);
+      font-weight: 700;
+    }
+
+    .subtitle {
+      margin: 0;
+      color: var(--text-secondary);
+      font-size: 0.95rem;
+      max-width: 68ch;
+    }
+
+    .header-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      justify-content: flex-end;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.4rem;
+      min-height: 44px;
+      padding: 0.5rem 0.95rem;
+      font-family: var(--font-sans);
+      font-size: 0.88rem;
+      font-weight: 600;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-strong);
+      background-color: var(--surface);
+      color: var(--text);
+      text-decoration: none;
+      transition: background-color 0.14s ease, border-color 0.14s ease, transform 0.08s ease;
+    }
+
+    .btn:hover {
+      background-color: var(--surface-muted);
+      border-color: var(--text);
+      color: var(--text);
+    }
+
+    .btn:active {
+      transform: translateY(1px);
+      background-color: var(--border);
+    }
+
+    #hide-done-btn[aria-pressed="true"] {
+      background-color: var(--accent);
+      border-color: var(--accent);
+      color: var(--accent-contrast);
+    }
+
+    .btn-primary {
+      background-color: var(--text);
+      border-color: var(--text);
+      color: var(--bg);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--text-secondary);
+      border-color: var(--text-secondary);
+      color: var(--bg);
+    }
+
+    .btn-quiet-danger {
+      border-color: var(--accent-soft-border);
+      color: var(--accent);
+      background-color: var(--surface);
+    }
+
+    .btn-quiet-danger:hover {
+      background-color: var(--accent-soft);
+      color: var(--accent-soft-text);
+      border-color: var(--accent);
+    }
+
+    .control-bar {
+      background-color: var(--surface-muted);
+      border-bottom: 1px solid var(--border);
+      padding: 0.85rem 0 1rem;
+    }
+
+    .section-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem 1.2rem;
+      margin-bottom: 0.8rem;
+      padding-bottom: 0.7rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-links a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--text);
+      text-decoration: none;
+      border-bottom: 2px solid transparent;
+    }
+
+    .section-links a:hover {
+      color: var(--accent);
+      border-bottom-color: var(--accent);
+    }
+
+    .section-links a:active {
+      color: var(--accent-hover);
+    }
+
+    .filter-row {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 260px;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .filter-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .filter-label {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+      margin-right: 0.2rem;
+    }
+
+    .filter-btn {
+      min-height: 44px;
+      padding: 0.45rem 0.85rem;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-strong);
+      background-color: var(--surface);
+      color: var(--text);
+      font-family: var(--font-sans);
+      font-size: 0.85rem;
+      font-weight: 600;
+      transition: background-color 0.14s ease, color 0.14s ease, border-color 0.14s ease;
+    }
+
+    .filter-btn:hover {
+      background-color: var(--surface-muted);
+      border-color: var(--text);
+    }
+
+    .filter-btn:active {
+      background-color: var(--border);
+    }
+
+    .filter-btn[aria-pressed="true"] {
+      background-color: var(--accent);
+      border-color: var(--accent);
+      color: var(--accent-contrast);
+    }
+
+    .progress-summary {
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    .progress-numbers {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 0.5rem;
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 8px;
+      background-color: var(--surface);
+      border: 1px solid var(--border-strong);
+      border-radius: 2px;
+      margin-top: 0.35rem;
+      overflow: hidden;
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background-color: var(--accent);
+      transition: width 0.2s ease;
+    }
+
+    main {
+      padding: 2rem 0 3.25rem;
+    }
+
+    .doc-section {
+      margin-bottom: 2.75rem;
+      scroll-margin-top: 1rem;
+    }
+
+    .doc-section:last-child {
+      margin-bottom: 0;
+    }
+
+    .section-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 0.75rem 1rem;
+      margin-bottom: 0.45rem;
+      padding-bottom: 0.45rem;
+      border-bottom: 1.5px solid var(--text);
+    }
+
+    h2 {
+      font-family: var(--font-serif);
+      font-size: clamp(1.32rem, 2.2vw, 1.6rem);
+      line-height: 1.22;
+      margin: 0;
+      color: var(--text);
+      font-weight: 700;
+    }
+
+    .section-tools {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .section-lead {
+      margin: 0.45rem 0 1.15rem;
+      color: var(--text-secondary);
+      font-size: 0.94rem;
+      max-width: 72ch;
+    }
+
+    h3 {
+      font-family: var(--font-serif);
+      font-size: 1.12rem;
+      line-height: 1.28;
+      margin: 0;
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    .tag {
+      display: inline-block;
+      padding: 0.16rem 0.48rem;
+      border-radius: 3px;
+      font-family: var(--font-mono);
+      font-size: 0.73rem;
+      font-weight: 600;
+      line-height: 1.35;
+      background-color: var(--surface-muted);
+      color: var(--text-secondary);
+      border: 1px solid var(--border);
+      vertical-align: middle;
+    }
+
+    .tag-priority {
+      background-color: var(--accent-soft);
+      color: var(--accent-soft-text);
+      border-color: var(--accent-soft-border);
+    }
+
+    .tag-stack {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem;
+    }
+
+    .alerts-list {
+      display: grid;
+      grid-template-columns: 1.25fr 1fr;
+      gap: 1rem;
+    }
+
+    .alert-panel {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--accent);
+      border-radius: var(--radius-md);
+      padding: 1.15rem 1.25rem;
+      box-shadow: var(--shadow-card);
+    }
+
+    .alert-panel h3 {
+      margin-bottom: 0.55rem;
+    }
+
+    .alert-panel p {
+      margin: 0 0 0.65rem;
+      font-size: 0.92rem;
+    }
+
+    .alert-panel p:last-child,
+    .alert-panel ul:last-child {
+      margin-bottom: 0;
+    }
+
+    .alert-panel ul {
+      margin: 0.4rem 0 0;
+      padding-left: 1.15rem;
+      font-size: 0.91rem;
+    }
+
+    .alert-panel li {
+      margin-bottom: 0.5rem;
+    }
+
+    .alert-panel li:last-child {
+      margin-bottom: 0;
+    }
+
+    .table-wrap {
+      width: 100%;
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-card);
+      overflow: hidden;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+    }
+
+    thead th {
+      background-color: var(--surface-muted);
+      color: var(--text);
+      font-weight: 700;
+      text-align: left;
+      padding: 0.7rem 0.9rem;
+      border-bottom: 1.5px solid var(--border-strong);
+      font-size: 0.82rem;
+    }
+
+    tbody td {
+      padding: 0.75rem 0.9rem;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    tbody tr:last-child td {
+      border-bottom: none;
+    }
+
+    tbody tr.row-priority {
+      background-color: var(--accent-soft);
+    }
+
+    .date-cell {
+      font-family: var(--font-mono);
+      font-size: 0.82rem;
+      font-weight: 600;
+      max-width: 185px;
+    }
+
+    .stage-cell {
+      font-weight: 600;
+      font-size: 0.86rem;
+      color: var(--text-secondary);
+      white-space: nowrap;
+    }
+
+    .calendar-shell {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-card);
+      overflow: hidden;
+    }
+
+    .month-grid {
+      width: 100%;
+      border-collapse: collapse;
+      table-layout: fixed;
+    }
+
+    .month-grid thead th {
+      text-align: center;
+      padding: 0.55rem 0.35rem;
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      background-color: var(--surface-muted);
+      color: var(--text);
+      border-right: 1px solid var(--border);
+    }
+
+    .month-grid thead th:last-child {
+      border-right: none;
+    }
+
+    .month-grid td {
+      height: 92px;
+      vertical-align: top;
+      padding: 0.4rem 0.45rem;
+      border: 1px solid var(--border);
+      font-size: 0.78rem;
+    }
+
+    .month-grid td.outside {
+      background-color: var(--surface-muted);
+      color: var(--text-secondary);
+    }
+
+    .month-grid td.has-conflict {
+      background-color: var(--accent-soft);
+    }
+
+    .day-num {
+      display: block;
+      font-family: var(--font-mono);
+      font-weight: 700;
+      font-size: 0.8rem;
+      margin-bottom: 0.25rem;
+      color: var(--text-secondary);
+    }
+
+    .month-grid td.has-event .day-num,
+    .month-grid td.has-conflict .day-num {
+      color: var(--text);
+    }
+
+    .cal-event {
+      display: block;
+      padding: 0.2rem 0.35rem;
+      margin-bottom: 0.22rem;
+      border-radius: 3px;
+      font-size: 0.72rem;
+      line-height: 1.28;
+      font-weight: 500;
+      background-color: var(--surface-muted);
+      color: var(--text);
+      border: 1px solid var(--border-strong);
+    }
+
+    .cal-event-priority {
+      background-color: var(--surface);
+      color: var(--accent-soft-text);
+      border-color: var(--accent);
+      font-weight: 600;
+    }
+
+    .checklist-group {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      margin-bottom: 1rem;
+      box-shadow: var(--shadow-card);
+      overflow: hidden;
+    }
+
+    .checklist-group-header {
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.5rem 1rem;
+      min-height: 52px;
+      padding: 0.85rem 1.15rem;
+      background-color: var(--surface-muted);
+      border-bottom: 1px solid transparent;
+      user-select: none;
+    }
+
+    .checklist-group[open] > .checklist-group-header {
+      border-bottom-color: var(--border);
+    }
+
+    .checklist-group-header::-webkit-details-marker {
+      display: none;
+    }
+
+    .summary-title-row {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+
+    .chevron {
+      display: inline-block;
+      font-family: var(--font-mono);
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+      transition: transform 0.15s ease;
+    }
+
+    details[open] > summary .chevron {
+      transform: rotate(90deg);
+    }
+
+    .summary-meta {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      font-size: 0.82rem;
+      color: var(--text-secondary);
+    }
+
+    .stage-counter {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 0.15rem 0.5rem;
+      border-radius: 3px;
+      background-color: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border-strong);
+    }
+
+    .format-box {
+      margin: 0.85rem 1.15rem 0.35rem;
+      padding: 0.75rem 0.95rem;
+      background-color: var(--surface-muted);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-sm);
+      font-size: 0.85rem;
+      color: var(--text);
+    }
+
+    .format-box p {
+      margin: 0 0 0.32rem;
+    }
+
+    .format-box p:last-child {
+      margin-bottom: 0;
+    }
+
+    .checklist-items {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .checklist-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.5rem;
+      padding: 0.65rem 1.15rem 0.8rem 0.75rem;
+      border-bottom: 1px solid var(--border);
+      background-color: var(--surface);
+      transition: background-color 0.14s ease;
+    }
+
+    .checklist-item:last-child {
+      border-bottom: none;
+    }
+
+    .checklist-item:hover {
+      background-color: var(--bg);
+    }
+
+    .checklist-item.is-done {
+      background-color: var(--surface-done);
+    }
+
+    .check-hit {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 44px;
+      height: 44px;
+      min-width: 44px;
+      margin-top: -0.35rem;
+      border-radius: var(--radius-sm);
+    }
+
+    .checklist-item input[type="checkbox"] {
+      appearance: none;
+      -webkit-appearance: none;
+      width: 22px;
+      height: 22px;
+      margin: 0;
+      border: 2px solid var(--border-strong);
+      border-radius: 4px;
+      background-color: var(--surface);
+      display: grid;
+      place-content: center;
+      transition: background-color 0.12s ease, border-color 0.12s ease;
+    }
+
+    .checklist-item input[type="checkbox"]:hover {
+      border-color: var(--accent);
+    }
+
+    .checklist-item input[type="checkbox"]::before {
+      content: "";
+      width: 12px;
+      height: 12px;
+      transform: scale(0);
+      transition: transform 0.1s ease;
+      background-color: var(--surface);
+      clip-path: polygon(14% 44%, 0 65%, 50% 100%, 100% 16%, 80% 0%, 43% 62%);
+    }
+
+    .checklist-item input[type="checkbox"]:checked {
+      background-color: var(--text-secondary);
+      border-color: var(--text-secondary);
+    }
+
+    .checklist-item input[type="checkbox"]:checked::before {
+      transform: scale(1);
+    }
+
+    .check-content {
+      flex: 1;
+      min-width: 0;
+      padding-top: 0.12rem;
+    }
+
+    .check-label {
+      display: block;
+      font-weight: 600;
+      font-size: 0.95rem;
+      line-height: 1.38;
+      color: var(--text);
+      margin-bottom: 0.22rem;
+    }
+
+    .checklist-item.is-done .check-label {
+      color: var(--text-done);
+      text-decoration: line-through;
+      text-decoration-thickness: 1.5px;
+    }
+
+    .check-detail {
+      margin: 0;
+      font-size: 0.86rem;
+      color: var(--text-secondary);
+      line-height: 1.48;
+    }
+
+    .checklist-item.is-done .check-detail {
+      color: var(--text-done);
+    }
+
+    .check-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem;
+      margin-top: 0.48rem;
+    }
+
+    .compare-hours {
+      margin-bottom: 1.25rem;
+    }
+
+    .plan-card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      margin-bottom: 1rem;
+      box-shadow: var(--shadow-card);
+      overflow: hidden;
+    }
+
+    .plan-card-header {
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.5rem 1rem;
+      min-height: 54px;
+      padding: 0.9rem 1.15rem;
+      background-color: var(--surface-muted);
+      border-bottom: 1px solid transparent;
+      user-select: none;
+    }
+
+    .plan-card[open] > .plan-card-header {
+      border-bottom-color: var(--border);
+    }
+
+    .plan-card-header::-webkit-details-marker {
+      display: none;
+    }
+
+    .plan-card-body {
+      padding: 0.95rem 1.15rem 1.15rem;
+    }
+
+    .plan-meta {
+      margin: 0 0 0.85rem;
+      font-size: 0.87rem;
+      color: var(--text-secondary);
+    }
+
+    .plan-card h4 {
+      font-family: var(--font-sans);
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--accent);
+      margin: 1rem 0 0.45rem;
+    }
+
+    .plan-card h4:first-of-type {
+      margin-top: 0.2rem;
+    }
+
+    .plan-table-wrap {
+      width: 100%;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      overflow-x: auto;
+    }
+
+    .plan-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.82rem;
+    }
+
+    .plan-table thead th {
+      padding: 0.5rem 0.55rem;
+      font-size: 0.77rem;
+      background-color: var(--surface-muted);
+      border-bottom: 1.5px solid var(--border-strong);
+      white-space: nowrap;
+    }
+
+    .plan-table tbody td {
+      padding: 0.45rem 0.55rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .plan-table tbody tr.row-total {
+      background-color: var(--surface-muted);
+      font-weight: 700;
+    }
+
+    .plan-table .num {
+      text-align: center;
+      font-family: var(--font-mono);
+      font-size: 0.79rem;
+      white-space: nowrap;
+    }
+
+    .plan-table .cond {
+      font-size: 0.78rem;
+      color: var(--text-secondary);
+    }
+
+    .plan-table tr.row-total .cond {
+      color: var(--text);
+    }
+
+    .plan-note {
+      margin: 0.65rem 0 0;
+      font-size: 0.82rem;
+      color: var(--text-secondary);
+    }
+
+    .contacts-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1rem;
+    }
+
+    .contact-card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 1.1rem 1.2rem;
+      box-shadow: var(--shadow-card);
+    }
+
+    .contact-card h3 {
+      margin-bottom: 0.4rem;
+    }
+
+    .contact-card dl {
+      margin: 0.7rem 0 0;
+      display: grid;
+      grid-template-columns: 120px minmax(0, 1fr);
+      gap: 0.38rem 0.75rem;
+      font-size: 0.88rem;
+    }
+
+    .contact-card dt {
+      font-weight: 700;
+      color: var(--text-secondary);
+    }
+
+    .contact-card dd {
+      margin: 0;
+      color: var(--text);
+      overflow-wrap: anywhere;
+    }
+
+    .state-box {
+      background-color: var(--surface);
+      border: 1px dashed var(--border-strong);
+      border-radius: var(--radius-md);
+      padding: 1.15rem 1.25rem;
+      margin-bottom: 1rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+    }
+
+    .state-box p {
+      margin: 0;
+    }
+
+    .is-hidden {
+      display: none !important;
+    }
+
+    .site-footer {
+      border-top: 1px solid var(--border);
+      background-color: var(--surface);
+      padding: 1.35rem 0;
+      font-size: 0.84rem;
+      color: var(--text-secondary);
+    }
+
+    .site-footer p {
+      margin: 0.25rem 0;
+    }
+
+    .mobile-nav {
+      display: none;
+    }
+
+    dialog {
+      max-width: 440px;
+      width: calc(100% - 2rem);
+      padding: 1.4rem 1.5rem;
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-lg);
+      background-color: var(--surface);
+      color: var(--text);
+      box-shadow: 0 14px 34px rgba(0, 0, 0, 0.28);
+    }
+
+    dialog::backdrop {
+      background-color: rgba(21, 20, 18, 0.62);
+    }
+
+    dialog h2 {
+      font-size: 1.25rem;
+      margin: 0 0 0.5rem;
+    }
+
+    dialog p {
+      margin: 0 0 1.2rem;
+      font-size: 0.93rem;
+      color: var(--text-secondary);
+    }
+
+    .dialog-actions {
+      display: flex;
+      justify-content: flex-end;
+      gap: 0.6rem;
+      flex-wrap: wrap;
+    }
+
+    /* Band 2: Tablet and small laptop (<= 980px) */
+    @media (max-width: 980px) {
+      .header-grid {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+      }
+
+      .header-actions {
+        justify-content: flex-start;
+      }
+
+      .filter-row {
+        grid-template-columns: 1fr;
+        gap: 0.85rem;
+      }
+
+      .alerts-list {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* March grid reflows into active-day agenda before cells cramp (<= 840px) */
+    @media (max-width: 840px) {
+      .month-grid,
+      .month-grid tbody,
+      .month-grid tr {
+        display: block;
+        width: 100%;
+      }
+
+      .month-grid thead {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+        clip: rect(0, 0, 0, 0);
+      }
+
+      .month-grid td {
+        display: none;
+        height: auto;
+        border: none;
+        border-bottom: 1px solid var(--border);
+        padding: 0.8rem 1rem;
+      }
+
+      .month-grid td.has-event,
+      .month-grid td.has-conflict {
+        display: block;
+      }
+
+      .month-grid td.day-empty-filtered {
+        display: none !important;
+      }
+
+      .month-grid .day-num {
+        font-size: 0.84rem;
+        margin-bottom: 0.4rem;
+        color: var(--accent);
+      }
+
+      .month-grid .day-num::after {
+        content: " · " attr(data-day-name);
+        color: var(--text);
+        font-family: var(--font-sans);
+        font-weight: 700;
+      }
+
+      .cal-event {
+        font-size: 0.84rem;
+        padding: 0.4rem 0.6rem;
+        margin-bottom: 0.35rem;
+      }
+
+      .cal-event:last-child {
+        margin-bottom: 0;
+      }
+    }
+
+    /* Data tables reflow into stacked cards where columns start squeezing (<= 840px) */
+    @media (max-width: 840px) {
+      #calendar-table,
+      #calendar-table tbody,
+      .compare-hours table,
+      .compare-hours tbody {
+        display: block;
+        width: 100%;
+      }
+
+      #calendar-table thead,
+      .compare-hours thead {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+        clip: rect(0, 0, 0, 0);
+      }
+
+      #calendar-table tbody tr {
+        display: flex;
+        flex-direction: column;
+        gap: 0.35rem;
+        padding: 0.9rem 1rem;
+        border-bottom: 1px solid var(--border);
+      }
+
+      #calendar-table tbody tr:last-child {
+        border-bottom: none;
+      }
+
+      #calendar-table tbody td {
+        display: block;
+        padding: 0;
+        border: none;
+      }
+
+      #calendar-table .date-cell {
+        white-space: normal;
+        color: var(--accent);
+        font-size: 0.84rem;
+      }
+
+      #calendar-table .stage-cell {
+        white-space: normal;
+        font-size: 0.8rem;
+      }
+
+      .compare-hours tbody tr {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 0.55rem 0.85rem;
+        padding: 0.95rem 1rem;
+        border-bottom: 1px solid var(--border);
+      }
+
+      .compare-hours tbody tr:last-child {
+        border-bottom: none;
+      }
+
+      .compare-hours tbody td {
+        display: block;
+        padding: 0;
+        border: none;
+        font-size: 0.85rem;
+      }
+
+      .compare-hours tbody td:first-child {
+        grid-column: 1 / -1;
+        font-size: 0.98rem;
+        padding-bottom: 0.3rem;
+        border-bottom: 1px solid var(--border);
+      }
+
+      .compare-hours tbody td[data-label]::before {
+        content: attr(data-label);
+        display: block;
+        font-family: var(--font-mono);
+        font-size: 0.71rem;
+        font-weight: 600;
+        color: var(--text-secondary);
+        margin-bottom: 0.1rem;
+      }
+
+      .plan-table-wrap {
+        overflow-x: visible;
+      }
+
+      .plan-table,
+      .plan-table tbody {
+        display: block;
+        width: 100%;
+      }
+
+      .plan-table thead {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+        clip: rect(0, 0, 0, 0);
+      }
+
+      .plan-table tbody tr {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: baseline;
+        gap: 0.3rem 0.5rem;
+        padding: 0.7rem 0.8rem;
+        border-bottom: 1px solid var(--border);
+      }
+
+      .plan-table tbody tr:last-child {
+        border-bottom: none;
+      }
+
+      .plan-table tbody td {
+        display: inline-flex;
+        align-items: baseline;
+        gap: 0.25rem;
+        padding: 0;
+        border: none;
+        font-size: 0.8rem;
+      }
+
+      .plan-table tbody td.uc-code {
+        font-family: var(--font-mono);
+        font-size: 0.75rem;
+        font-weight: 700;
+        color: var(--accent);
+        background-color: var(--surface-muted);
+        padding: 0.1rem 0.38rem;
+        border-radius: 3px;
+        border: 1px solid var(--border);
+      }
+
+      .plan-table tbody td.uc-name {
+        flex: 1 1 calc(100% - 3.5rem);
+        font-weight: 600;
+        font-size: 0.9rem;
+        color: var(--text);
+        margin-bottom: 0.15rem;
+      }
+
+      .plan-table tbody td.uc-chip {
+        background-color: var(--surface-muted);
+        border: 1px solid var(--border);
+        border-radius: 3px;
+        padding: 0.12rem 0.42rem;
+        font-size: 0.75rem;
+        color: var(--text-secondary);
+        white-space: normal;
+      }
+
+      .plan-table tbody td.uc-chip[data-label]::before {
+        content: attr(data-label) ": ";
+        font-family: var(--font-mono);
+        font-weight: 600;
+        color: var(--text);
+      }
+
+      .plan-table tbody tr.row-total td.uc-code {
+        display: none;
+      }
+
+      .plan-table tbody tr.row-total td.uc-name {
+        flex-basis: 100%;
+      }
+
+      .plan-table tbody tr.row-total td.uc-chip:empty,
+      .plan-table tbody td.uc-chip[data-empty="true"] {
+        display: none;
+      }
+    }
+
+    /* Band 3: Phone (<= 680px) */
+    @media (max-width: 680px) {
+      body {
+        font-size: 15px;
+        padding-bottom: calc(74px + env(safe-area-inset-bottom, 0px));
+      }
+
+      .container {
+        padding: 0 0.95rem;
+      }
+
+      .site-header {
+        padding: 1.2rem 0 1rem;
+      }
+
+      .header-actions {
+        width: 100%;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 0.5rem;
+      }
+
+      .header-actions #print-btn {
+        grid-column: 1 / -1;
+      }
+
+      .section-links {
+        display: none;
+      }
+
+      .filter-label {
+        width: 100%;
+        margin-bottom: -0.15rem;
+      }
+
+      .filter-group {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 0.5rem;
+      }
+
+      .filter-group .filter-label,
+      .filter-group .filter-btn[data-filter="all"] {
+        grid-column: 1 / -1;
+      }
+
+      .filter-btn {
+        width: 100%;
+        text-align: center;
+        padding: 0.45rem 0.6rem;
+      }
+
+      main {
+        padding: 1.35rem 0 2rem;
+      }
+
+      .doc-section {
+        margin-bottom: 2rem;
+      }
+
+      .section-head {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      .section-tools {
+        width: 100%;
+      }
+
+      .section-tools .btn {
+        flex: 1 1 auto;
+      }
+
+      .checklist-group-header,
+      .plan-card-header {
+        padding: 0.8rem 0.9rem;
+      }
+
+      .format-box {
+        margin: 0.75rem 0.9rem 0.3rem;
+      }
+
+      .checklist-item {
+        padding: 0.65rem 0.9rem 0.8rem 0.5rem;
+      }
+
+      .plan-card-body {
+        padding: 0.75rem 0.85rem 0.95rem;
+      }
+
+      .contacts-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .contact-card dl {
+        grid-template-columns: 1fr;
+        gap: 0.12rem;
+      }
+
+      .contact-card dt {
+        margin-top: 0.45rem;
+      }
+
+      .contact-card dt:first-child {
+        margin-top: 0;
+      }
+
+      .mobile-nav {
+        display: grid;
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+        gap: 0.25rem;
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        z-index: 60;
+        background-color: var(--surface);
+        border-top: 1.5px solid var(--border-strong);
+        padding: 0.3rem 0.4rem calc(0.3rem + env(safe-area-inset-bottom, 0px));
+        box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.12);
+      }
+
+      .mobile-nav a {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 46px;
+        padding: 0.25rem 0.2rem;
+        border-radius: var(--radius-sm);
+        font-size: 0.76rem;
+        font-weight: 700;
+        color: var(--text);
+        text-decoration: none;
+        text-align: center;
+      }
+
+      .mobile-nav a:hover,
+      .mobile-nav a:active {
+        background-color: var(--accent-soft);
+        color: var(--accent-soft-text);
+      }
+    }
+
+    @media print {
+      @page {
+        size: A4 portrait;
+        margin: 11mm;
+      }
+
+      html, body, html[data-theme="dark"], html[data-theme="dark"] body {
+        background: #FFFFFF !important;
+        color: #1A1816 !important;
+        font-size: 9.2pt !important;
+        line-height: 1.38 !important;
+        padding-bottom: 0 !important;
+      }
+
+      .skip-link,
+      .control-bar,
+      .header-actions,
+      .section-tools,
+      .mobile-nav,
+      .state-box,
+      .chevron,
+      dialog {
+        display: none !important;
+      }
+
+      .site-header {
+        padding: 0 0 0.55rem !important;
+        border-bottom: 2px solid #1A1816 !important;
+        background: #FFFFFF !important;
+      }
+
+      h1 {
+        font-size: 16pt !important;
+        color: #1A1816 !important;
+      }
+
+      .section-head {
+        border-bottom: 1.5px solid #1A1816 !important;
+        margin: 0.8rem 0 0.3rem !important;
+        padding-bottom: 0.2rem !important;
+        break-after: avoid;
+      }
+
+      h2 {
+        font-size: 12pt !important;
+        color: #1A1816 !important;
+      }
+
+      h3 {
+        font-size: 10pt !important;
+        color: #1A1816 !important;
+        break-after: avoid;
+      }
+
+      main {
+        padding: 0.35rem 0 0 !important;
+      }
+
+      .doc-section {
+        margin-bottom: 0.7rem !important;
+      }
+
+      .is-hidden {
+        display: revert !important;
+      }
+
+      .checklist-item.is-hidden {
+        display: flex !important;
+      }
+
+      tr.is-hidden {
+        display: table-row !important;
+      }
+
+      .contact-card.is-hidden,
+      .plan-card.is-hidden,
+      .checklist-group.is-hidden {
+        display: block !important;
+      }
+
+      .alerts-list {
+        grid-template-columns: 1.25fr 1fr !important;
+        gap: 0.6rem !important;
+      }
+
+      .contacts-grid {
+        grid-template-columns: 1fr 1fr !important;
+        gap: 0.5rem !important;
+      }
+
+      .alert-panel,
+      .table-wrap,
+      .calendar-shell,
+      .checklist-group,
+      .plan-card,
+      .contact-card {
+        box-shadow: none !important;
+        background: #FFFFFF !important;
+        border-color: #9E978B !important;
+      }
+
+      .alert-panel {
+        border-top-color: #9E341E !important;
+      }
+
+      .checklist-group {
+        margin-bottom: 0.6rem !important;
+      }
+
+      .checklist-group-header,
+      .plan-card-header {
+        background: #F4F1EA !important;
+        border-bottom: 1px solid #9E978B !important;
+        min-height: 0 !important;
+        padding: 0.42rem 0.65rem !important;
+      }
+
+      .contact-card {
+        padding: 0.65rem 0.8rem !important;
+      }
+
+      .contact-card dl {
+        grid-template-columns: 95px 1fr !important;
+        font-size: 7.8pt !important;
+        gap: 0.2rem 0.5rem !important;
+      }
+
+      .alert-panel,
+      .contact-card,
+      .checklist-item,
+      tr {
+        break-inside: avoid;
+      }
+
+      thead {
+        display: table-header-group !important;
+        position: static !important;
+        width: auto !important;
+        height: auto !important;
+        clip: auto !important;
+      }
+
+      table {
+        display: table !important;
+        font-size: 8pt !important;
+      }
+
+      tbody {
+        display: table-row-group !important;
+      }
+
+      tr {
+        display: table-row !important;
+      }
+
+      th, td {
+        display: table-cell !important;
+        padding: 0.32rem 0.42rem !important;
+      }
+
+      td::before,
+      .day-num::after {
+        content: none !important;
+      }
+
+      .month-grid td {
+        display: table-cell !important;
+        height: 58px !important;
+        padding: 0.2rem 0.25rem !important;
+        border: 1px solid #BDB6AA !important;
+        font-size: 7pt !important;
+      }
+
+      .cal-event {
+        font-size: 6.35pt !important;
+        background: #F4F1EA !important;
+        color: #1A1816 !important;
+        border-color: #8C8377 !important;
+      }
+
+      .cal-event-priority,
+      tbody tr.row-priority,
+      .month-grid td.has-conflict {
+        background: #F7EAE6 !important;
+        color: #7F2816 !important;
+      }
+
+      .check-hit {
+        width: 18px !important;
+        height: 18px !important;
+        min-width: 18px !important;
+        margin-top: 0 !important;
+      }
+
+      .checklist-item {
+        padding: 0.28rem 0.55rem !important;
+        gap: 0.4rem !important;
+        background: #FFFFFF !important;
+      }
+
+      .checklist-item input[type="checkbox"] {
+        width: 13px !important;
+        height: 13px !important;
+        border-width: 1.5px !important;
+        border-color: #4F4A43 !important;
+      }
+
+      .check-label {
+        font-size: 8.3pt !important;
+        margin-bottom: 0.08rem !important;
+        color: #1A1816 !important;
+        text-decoration: none !important;
+      }
+
+      .check-detail {
+        font-size: 7.3pt !important;
+        line-height: 1.3 !important;
+        color: #4F4A43 !important;
+      }
+
+      .check-meta {
+        margin-top: 0.2rem !important;
+      }
+
+      .tag {
+        background: #F4F1EA !important;
+        color: #3F3B35 !important;
+        border-color: #9E978B !important;
+        font-size: 6.4pt !important;
+      }
+
+      .tag-priority {
+        background: #F7EAE6 !important;
+        color: #7F2816 !important;
+        border-color: #9E341E !important;
+      }
+
+      .plan-card {
+        margin-bottom: 0.7rem !important;
+      }
+
+      .plan-card-body {
+        padding: 0.45rem 0.65rem 0.55rem !important;
+      }
+
+      .plan-card h4 {
+        font-size: 8.1pt !important;
+        margin: 0.5rem 0 0.22rem !important;
+        color: #7F2816 !important;
+        break-after: avoid;
+      }
+
+      .plan-meta,
+      .plan-note {
+        font-size: 7.1pt !important;
+      }
+
+      .plan-table {
+        font-size: 6.65pt !important;
+      }
+
+      .plan-table thead th,
+      .plan-table tbody td {
+        padding: 0.2rem 0.28rem !important;
+      }
+
+      .plan-card-break,
+      .print-break {
+        break-before: page;
+      }
+
+      a {
+        color: #7F2816 !important;
+      }
+
+      .site-footer {
+        background: #FFFFFF !important;
+        border-top: 1px solid #9E978B !important;
+        padding: 0.45rem 0 0 !important;
+        font-size: 7.4pt !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+
+  <header class="site-header">
+    <div class="container header-grid">
+      <div>
+        <h1>Cuaderno de Ingreso UPC 2027</h1>
+        <p class="subtitle">
+          Fechas, checklist de trámites, legajo físico y planes de estudio de tus cuatro preinscripciones en la Universidad Provincial de Córdoba:
+          Videojuegos (FAD), Ciberseguridad (FCSHE), Ciencia de Datos e IA (FCSHE) y Programación Full Stack (FCSHE).
+        </p>
+      </div>
+      <div class="header-actions">
+        <button type="button" class="btn btn-primary" id="print-btn">Imprimir o guardar PDF</button>
+        <button type="button" class="btn" id="theme-toggle" aria-pressed="false">Modo oscuro</button>
+        <button type="button" class="btn btn-quiet-danger" id="open-reset-btn">Reiniciar marcas</button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="control-bar" aria-label="Secciones y filtro por propuesta">
+    <div class="container">
+      <div class="section-links">
+        <a href="#alertas">Prioridades</a>
+        <a href="#calendario">Cronograma</a>
+        <a href="#marzo-2027">Marzo 2027</a>
+        <a href="#checklist">Checklist</a>
+        <a href="#planes">Planes y horas</a>
+        <a href="#contactos">Sedes y contactos</a>
+      </div>
+      <div class="filter-row">
+        <div class="filter-group" role="group" aria-label="Filtrar por carrera">
+          <span class="filter-label">PROPUESTA:</span>
+          <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">Todas (4)</button>
+          <button type="button" class="filter-btn" data-filter="vj" aria-pressed="false">Videojuegos</button>
+          <button type="button" class="filter-btn" data-filter="ciber" aria-pressed="false">Ciberseguridad</button>
+          <button type="button" class="filter-btn" data-filter="ia" aria-pressed="false">Ciencia de Datos e IA</button>
+          <button type="button" class="filter-btn" data-filter="fs" aria-pressed="false">Full Stack</button>
+        </div>
+        <div class="progress-summary" aria-live="polite">
+          <div class="progress-numbers">
+            <span id="progress-text">0 de 0 completadas</span>
+            <span id="progress-pct">0%</span>
+          </div>
+          <div class="progress-track" role="progressbar" aria-label="Progreso del checklist" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progress-bar">
+            <div class="progress-fill" id="progress-fill"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main id="contenido-principal" class="container">
+    <section id="alertas" class="doc-section">
+      <div class="section-head">
+        <h2>Acciones prioritarias</h2>
+      </div>
+      <p class="section-lead">Trámites que conviene resolver antes del inicio virtual en febrero y puntos de coordinación para la segunda semana de marzo.</p>
+
+      <div class="alerts-list">
+        <article class="alert-panel">
+          <h3>Inscripción abierta al examen presencial del CIEU</h3>
+          <p>
+            En Ciberseguridad y Ciencia de Datos e IA las mesas se asignan por orden de registro en Google Forms hasta cubrir el cupo áulico, siempre que completes el 100% de los módulos virtuales en Moodle:
+          </p>
+          <ul>
+            <li>
+              <strong>Ciberseguridad</strong> (lunes <code>08/03/2027</code>, Belardinelli 2945):
+              <a href="https://forms.gle/62pf8JNuGcauqkpw6" target="_blank" rel="noopener noreferrer">Anotarse al turno de examen</a>
+            </li>
+            <li>
+              <strong>Ciencia de Datos e IA</strong> (martes <code>09/03/2027</code>, Belardinelli 2945):
+              <a href="https://forms.gle/4gWvgr6eFz9HsrXy6" target="_blank" rel="noopener noreferrer">Anotarse al turno de examen</a>
+            </li>
+          </ul>
+          <p>
+            <strong>Cruce del martes 09/03/2027:</strong> ese día rendís Ciencia de Datos e IA en Belardinelli 2945 y a la tarde abre la recepción del legajo de Full Stack en Defensa 60 (<code>18:30 a 20:30 hs</code>).
+          </p>
+        </article>
+
+        <article class="alert-panel">
+          <h3>Documentación que lleva tiempo</h3>
+          <ul>
+            <li>
+              <strong>Correo Etapa A1 (FCSHE):</strong> no mandan acuse de recibo. Revisá en Enviados que cada correo tenga PDFs sueltos (sin ZIP/RAR ni enlaces) con asunto y nombre exactos, porque cualquier desvío lo desestima sin aviso.
+            </li>
+            <li>
+              <strong>Ficha Médica Simple (2026/2027):</strong> pedí turno con tiempo para firma y sello médico (público o privado). Si tenés patología o medicación crónica, sumá certificado médico.
+            </li>
+            <li>
+              <strong>Partida de nacimiento actualizada:</strong> en Córdoba la descargás legalizada desde <a href="https://cidi.cba.gov.ar/portal-publico/" target="_blank" rel="noopener noreferrer">Ciudadano Digital (CiDi)</a>.
+            </li>
+            <li>
+              <strong>CUE del secundario:</strong> obligatorio en las tres propuestas de FCSHE. Si no aparece en el analítico, pedí constancia en tu colegio.
+            </li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="calendario" class="doc-section">
+      <div class="section-head">
+        <h2>Cronograma unificado (2026 y 2027)</h2>
+      </div>
+      <p class="section-lead">En pantallas chicas cada fila pasa a formato ficha para que leas fechas y sedes sin desplazar la tabla hacia los costados.</p>
+
+      <div class="table-wrap">
+        <table id="calendar-table">
+          <thead>
+            <tr>
+              <th scope="col">Fecha / Período</th>
+              <th scope="col">Etapa</th>
+              <th scope="col">Detalle y sede</th>
+              <th scope="col">Propuestas</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr data-careers="vj,ciber,ia,fs">
+              <td class="date-cell">01/12/2026 al 21/12/2026</td>
+              <td class="stage-cell">A1 · Preinscripción</td>
+              <td>
+                Carga online en SIU Guaraní con cuenta Gmail. En Videojuegos (FAD) adjuntás toda la documentación dentro del formulario; en las 3 de FCSHE además tenés que mandar el analítico por correo en PDF.
+              </td>
+              <td>
+                <div class="tag-stack">
+                  <span class="tag">Videojuegos</span>
+                  <span class="tag">Ciberseguridad</span>
+                  <span class="tag">IA</span>
+                  <span class="tag">Full Stack</span>
+                </div>
+              </td>
+            </tr>
+            <tr data-careers="ciber,ia">
+              <td class="date-cell">15/02/2027 (14:00) al 26/02/2027</td>
+              <td class="stage-cell">A2 · CIEU virtual</td>
+              <td>
+                Apertura del Aula Virtual en Moodle y cursado obligatorio con tutorías específicas. Tenés que completar el 100% de las actividades para habilitar el examen presencial.
+              </td>
+              <td>
+                <div class="tag-stack">
+                  <span class="tag">Ciberseguridad</span>
+                  <span class="tag">IA</span>
+                </div>
+              </td>
+            </tr>
+            <tr data-careers="ciber">
+              <td class="date-cell">Lunes 08/03/2027</td>
+              <td class="stage-cell">A2 · Examen CIEU</td>
+              <td>
+                Evaluación presencial de Ciberseguridad en <strong>Av. Cjal. Felipe Belardinelli 2945</strong>. Informan mesa y horario al cerrar la etapa virtual según orden de inscripción.
+              </td>
+              <td>
+                <div class="tag-stack">
+                  <span class="tag">Ciberseguridad</span>
+                </div>
+              </td>
+            </tr>
+            <tr class="row-priority" data-careers="ia,fs">
+              <td class="date-cell">Martes 09/03/2027</td>
+              <td class="stage-cell">Cruce de fechas</td>
+              <td>
+                Examen presencial CIEU de <strong>Ciencia de Datos e IA</strong> en <strong>Belardinelli 2945</strong> y primer día de matriculación en papel de <strong>Full Stack</strong> en Defensa 60 (<code>18:30 a 20:30 hs</code>).
+              </td>
+              <td>
+                <div class="tag-stack">
+                  <span class="tag">IA</span>
+                  <span class="tag">Full Stack</span>
+                  <span class="tag tag-priority">Coordinar horario</span>
+                </div>
+              </td>
+            </tr>
+            <tr data-careers="fs">
+              <td class="date-cell">09/03/2027 al 12/03/2027 (18:30 a 20:30)</td>
+              <td class="stage-cell">B · Matriculación</td>
+              <td>
+                Presentación del legajo físico de Programación Full Stack en <strong>Escuela Marta Juana (FCSHE), Defensa 60</strong>. Carrera con cupo máximo de ingreso.
+              </td>
+              <td>
+                <div class="tag-stack">
+                  <span class="tag">Full Stack</span>
+                </div>
+              </td>
+            </tr>
+            <tr data-careers="ciber,ia,fs">
+              <td class="date-cell">Viernes 12/03/2027</td>
+              <td class="stage-cell">A2 · LOM y cierre</td>
+              <td>
+                Publicación en Moodle de la <strong>Lista de Orden de Mérito (LOM)</strong> de Ciberseguridad e IA hasta cubrir cupo máximo. Último día para entregar legajo de Full Stack (<code>18:30 a 20:30 hs</code>).
+              </td>
+              <td>
+                <div class="tag-stack">
+                  <span class="tag">Ciberseguridad</span>
+                  <span class="tag">IA</span>
+                  <span class="tag">Full Stack</span>
+                </div>
+              </td>
+            </tr>
+            <tr data-careers="fs">
+              <td class="date-cell">13/03/2027 al 19/03/2027</td>
+              <td class="stage-cell">C · Materias</td>
+              <td>
+                Inscripción online a unidades curriculares de Programación Full Stack por autogestión SIU Guaraní.
+              </td>
+              <td>
+                <div class="tag-stack">
+                  <span class="tag">Full Stack</span>
+                </div>
+              </td>
+            </tr>
+            <tr data-careers="ciber,ia">
+              <td class="date-cell">Lunes 15/03 y Martes 16/03/2027</td>
+              <td class="stage-cell">B · Matriculación</td>
+              <td>
+                Entrega presencial del legajo en papel en <strong>Mesa de entrada, Av. Cjal. Felipe Belardinelli 2945</strong>, en la franja asignada junto con la LOM.
+              </td>
+              <td>
+                <div class="tag-stack">
+                  <span class="tag">Ciberseguridad</span>
+                  <span class="tag">IA</span>
+                </div>
+              </td>
+            </tr>
+            <tr data-careers="ciber,ia">
+              <td class="date-cell">19/03/2027 al 22/03/2027</td>
+              <td class="stage-cell">C · Materias</td>
+              <td>
+                Inscripción online a unidades curriculares en SIU Guaraní para ingresantes matriculados.
+              </td>
+              <td>
+                <div class="tag-stack">
+                  <span class="tag">Ciberseguridad</span>
+                  <span class="tag">IA</span>
+                </div>
+              </td>
+            </tr>
+            <tr data-careers="ciber,ia">
+              <td class="date-cell">Semana del 22/03/2027</td>
+              <td class="stage-cell">C · Inicio cursado</td>
+              <td>
+                Comienzo de clases presenciales de Ciberseguridad y Ciencia de Datos e IA.
+              </td>
+              <td>
+                <div class="tag-stack">
+                  <span class="tag">Ciberseguridad</span>
+                  <span class="tag">IA</span>
+                </div>
+              </td>
+            </tr>
+            <tr data-careers="fs">
+              <td class="date-cell">Jueves 25/03/2027</td>
+              <td class="stage-cell">C · Inicio cursado</td>
+              <td>
+                Comienzo de clases presenciales de Programación Full Stack.
+              </td>
+              <td>
+                <div class="tag-stack">
+                  <span class="tag">Full Stack</span>
+                </div>
+              </td>
+            </tr>
+            <tr data-careers="vj">
+              <td class="date-cell">Pendiente FAD</td>
+              <td class="stage-cell">A2 / B / C</td>
+              <td>
+                <strong>Videojuegos (FAD):</strong> CIEU, inscripción a materias e inicio de clases figuran como <code>[A CONFIRMAR POR LA FAD]</code>. El legajo físico se entrega tras finalizar el CIEU de lunes a viernes (<code>9:30 a 16:00 hs</code>) en Campus Sur, Av. Pablo Ricchieri 1955.
+              </td>
+              <td>
+                <div class="tag-stack">
+                  <span class="tag">Videojuegos</span>
+                </div>
+              </td>
+            </tr>
+            <tr data-careers="fs">
+              <td class="date-cell">Pendiente FCSHE</td>
+              <td class="stage-cell">A2 · CIEU</td>
+              <td>
+                <strong>Programación Full Stack:</strong> fechas, horarios y modalidad del CIEU figuran como <code>DEFINIR</code> en el instructivo oficial.
+              </td>
+              <td>
+                <div class="tag-stack">
+                  <span class="tag">Full Stack</span>
+                </div>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="marzo-2027" class="doc-section">
+      <div class="section-head">
+        <h2>Agenda de marzo de 2027</h2>
+      </div>
+      <p class="section-lead">En escritorio se muestra el mes completo (el 1 de marzo de 2027 cae lunes); en móvil se listan directo los días con actividad.</p>
+
+      <div class="state-box is-hidden" id="march-empty">
+        <p><strong>Sin fechas confirmadas en marzo para esta propuesta:</strong> la Facultad de Arte y Diseño todavía tiene marcadas como pendientes las fechas del CIEU, matriculación e inicio de clases de Videojuegos.</p>
+        <button type="button" class="btn" id="show-all-from-march">Ver las 4 propuestas</button>
+      </div>
+
+      <div class="calendar-shell" id="march-shell">
+        <table class="month-grid" aria-label="Calendario de marzo de 2027">
+          <thead>
+            <tr>
+              <th scope="col">Lun</th>
+              <th scope="col">Mar</th>
+              <th scope="col">Mié</th>
+              <th scope="col">Jue</th>
+              <th scope="col">Vie</th>
+              <th scope="col">Sáb</th>
+              <th scope="col">Dom</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><span class="day-num">1</span></td>
+              <td><span class="day-num">2</span></td>
+              <td><span class="day-num">3</span></td>
+              <td><span class="day-num">4</span></td>
+              <td><span class="day-num">5</span></td>
+              <td><span class="day-num">6</span></td>
+              <td><span class="day-num">7</span></td>
+            </tr>
+            <tr>
+              <td class="has-event">
+                <span class="day-num" data-day-name="Lunes 8 de marzo">8</span>
+                <span class="cal-event" data-careers="ciber">Examen CIEU Ciberseguridad (Belardinelli 2945)</span>
+              </td>
+              <td class="has-conflict">
+                <span class="day-num" data-day-name="Martes 9 de marzo">9</span>
+                <span class="cal-event" data-careers="ia">Examen CIEU IA (Belardinelli 2945)</span>
+                <span class="cal-event cal-event-priority" data-careers="fs">Matric. Full Stack 18:30 a 20:30 (Defensa 60)</span>
+              </td>
+              <td class="has-event">
+                <span class="day-num" data-day-name="Miércoles 10 de marzo">10</span>
+                <span class="cal-event" data-careers="fs">Matric. Full Stack 18:30 a 20:30 (Defensa 60)</span>
+              </td>
+              <td class="has-event">
+                <span class="day-num" data-day-name="Jueves 11 de marzo">11</span>
+                <span class="cal-event" data-careers="fs">Matric. Full Stack 18:30 a 20:30 (Defensa 60)</span>
+              </td>
+              <td class="has-conflict">
+                <span class="day-num" data-day-name="Viernes 12 de marzo">12</span>
+                <span class="cal-event cal-event-priority" data-careers="ciber,ia">Publicación LOM (Ciberseguridad e IA)</span>
+                <span class="cal-event" data-careers="fs">Último día matric. Full Stack 18:30 a 20:30</span>
+              </td>
+              <td class="has-event">
+                <span class="day-num" data-day-name="Sábado 13 de marzo">13</span>
+                <span class="cal-event" data-careers="fs">Abre inscr. materias Full Stack</span>
+              </td>
+              <td class="has-event">
+                <span class="day-num" data-day-name="Domingo 14 de marzo">14</span>
+                <span class="cal-event" data-careers="fs">Inscr. materias Full Stack</span>
+              </td>
+            </tr>
+            <tr>
+              <td class="has-event">
+                <span class="day-num" data-day-name="Lunes 15 de marzo">15</span>
+                <span class="cal-event cal-event-priority" data-careers="ciber,ia">Matric. Ciberseguridad e IA (Belardinelli 2945)</span>
+                <span class="cal-event" data-careers="fs">Inscr. materias Full Stack</span>
+              </td>
+              <td class="has-event">
+                <span class="day-num" data-day-name="Martes 16 de marzo">16</span>
+                <span class="cal-event cal-event-priority" data-careers="ciber,ia">Matric. Ciberseguridad e IA (Belardinelli 2945)</span>
+                <span class="cal-event" data-careers="fs">Inscr. materias Full Stack</span>
+              </td>
+              <td class="has-event">
+                <span class="day-num" data-day-name="Miércoles 17 de marzo">17</span>
+                <span class="cal-event" data-careers="fs">Inscr. materias Full Stack</span>
+              </td>
+              <td class="has-event">
+                <span class="day-num" data-day-name="Jueves 18 de marzo">18</span>
+                <span class="cal-event" data-careers="fs">Inscr. materias Full Stack</span>
+              </td>
+              <td class="has-event">
+                <span class="day-num" data-day-name="Viernes 19 de marzo">19</span>
+                <span class="cal-event" data-careers="fs">Cierra inscr. materias Full Stack</span>
+                <span class="cal-event" data-careers="ciber,ia">Abre inscr. materias Ciber e IA</span>
+              </td>
+              <td class="has-event">
+                <span class="day-num" data-day-name="Sábado 20 de marzo">20</span>
+                <span class="cal-event" data-careers="ciber,ia">Inscr. materias Ciber e IA</span>
+              </td>
+              <td class="has-event">
+                <span class="day-num" data-day-name="Domingo 21 de marzo">21</span>
+                <span class="cal-event" data-careers="ciber,ia">Inscr. materias Ciber e IA</span>
+              </td>
+            </tr>
+            <tr>
+              <td class="has-event">
+                <span class="day-num" data-day-name="Lunes 22 de marzo">22</span>
+                <span class="cal-event cal-event-priority" data-careers="ciber,ia">Cierra inscr. materias e inicia semana de clases Ciber e IA</span>
+              </td>
+              <td><span class="day-num">23</span></td>
+              <td><span class="day-num">24</span></td>
+              <td class="has-event">
+                <span class="day-num" data-day-name="Jueves 25 de marzo">25</span>
+                <span class="cal-event cal-event-priority" data-careers="fs">Inicio de clases Full Stack</span>
+              </td>
+              <td><span class="day-num">26</span></td>
+              <td><span class="day-num">27</span></td>
+              <td><span class="day-num">28</span></td>
+            </tr>
+            <tr>
+              <td><span class="day-num">29</span></td>
+              <td><span class="day-num">30</span></td>
+              <td><span class="day-num">31</span></td>
+              <td class="outside"><span class="day-num">1 abr</span></td>
+              <td class="outside"><span class="day-num">2 abr</span></td>
+              <td class="outside"><span class="day-num">3 abr</span></td>
+              <td class="outside"><span class="day-num">4 abr</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="checklist" class="doc-section print-break">
+      <div class="section-head">
+        <h2>Checklist paso a paso y legajo</h2>
+        <div class="section-tools">
+          <button type="button" class="btn" id="hide-done-btn" aria-pressed="false">Ocultar completadas</button>
+          <button type="button" class="btn" id="toggle-stages-btn">Contraer etapas</button>
+        </div>
+      </div>
+      <p class="section-lead">
+        Marcá cada paso desde el celular o la compu; tu avance queda guardado localmente en este navegador. Podés plegar cada etapa terminada o filtrar para ver solo lo pendiente.
+      </p>
+
+      <div class="state-box is-hidden" id="checklist-done-empty">
+        <p><strong>No quedan tareas pendientes en esta vista:</strong> todas las casillas del filtro actual ya están marcadas y tenés activado "Ocultar completadas".</p>
+        <button type="button" class="btn" id="show-done-inline">Mostrar completadas</button>
+      </div>
+
+      <details class="checklist-group" data-group="a1" open>
+        <summary class="checklist-group-header">
+          <span class="summary-title-row">
+            <span class="chevron" aria-hidden="true">&#9656;</span>
+            <h3>Etapa A1 · Preinscripción online y correo</h3>
+          </span>
+          <span class="summary-meta">
+            <span>01/12 al 21/12/2026</span>
+            <span class="stage-counter" data-stage-counter="a1">0 / 7</span>
+          </span>
+        </summary>
+        <div class="format-box" data-careers="ciber,ia,fs">
+          <p><strong>Regla estricta para correos de FCSHE</strong> (un único correo, PDFs adjuntos directos, sin ZIP/RAR ni enlaces):</p>
+          <p>Asunto: <code>Preinscripción - Apellido/s, Nombre/s - DNI - Nombre de la carrera</code></p>
+          <p>Archivo: <code>Nombre y Apellido - DNI - Tipo de documento - Carrera.pdf</code></p>
+        </div>
+        <ul class="checklist-items">
+          <li class="checklist-item" data-careers="vj">
+            <label class="check-hit" for="chk-a1-vj"><input type="checkbox" id="chk-a1-vj"></label>
+            <div class="check-content">
+              <label class="check-label" for="chk-a1-vj">Guardar comprobante SIU Guaraní: Videojuegos (FAD)</label>
+              <p class="check-detail">Confirmar que DNI, foto carnet digital y Certificado Analítico Secundario hayan quedado adjuntos en PDF dentro del formulario (FAD no pide correo aparte).</p>
+              <div class="check-meta"><span class="tag">Videojuegos · FAD</span></div>
+            </div>
+          </li>
+          <li class="checklist-item" data-careers="ciber">
+            <label class="check-hit" for="chk-a1-ciber-siu"><input type="checkbox" id="chk-a1-ciber-siu"></label>
+            <div class="check-content">
+              <label class="check-label" for="chk-a1-ciber-siu">Guardar comprobante SIU Guaraní: Ciberseguridad</label>
+              <p class="check-detail">Verificar carga de DNI o pasaporte y foto carnet digital en PDF en el formulario online.</p>
+              <div class="check-meta"><span class="tag">Ciberseguridad</span></div>
+            </div>
+          </li>
+          <li class="checklist-item" data-careers="ciber">
+            <label class="check-hit" for="chk-a1-ciber-mail"><input type="checkbox" id="chk-a1-ciber-mail"></label>
+            <div class="check-content">
+              <label class="check-label" for="chk-a1-ciber-mail">Verificar envío del correo obligatorio: Ciberseguridad</label>
+              <p class="check-detail">Revisar en Enviados de Gmail que el correo a <code>carreras.ditp@upc.edu.ar</code> tenga el analítico en PDF adjunto y respete asunto y nombre de archivo.</p>
+              <div class="check-meta"><span class="tag">Ciberseguridad</span><span class="tag tag-priority">Sin acuse de recibo</span></div>
+            </div>
+          </li>
+          <li class="checklist-item" data-careers="ia">
+            <label class="check-hit" for="chk-a1-ia-siu"><input type="checkbox" id="chk-a1-ia-siu"></label>
+            <div class="check-content">
+              <label class="check-label" for="chk-a1-ia-siu">Guardar comprobante SIU Guaraní: Ciencia de Datos e IA</label>
+              <p class="check-detail">Verificar carga de DNI o pasaporte y foto carnet digital en PDF en el formulario online.</p>
+              <div class="check-meta"><span class="tag">Ciencia de Datos e IA</span></div>
+            </div>
+          </li>
+          <li class="checklist-item" data-careers="ia">
+            <label class="check-hit" for="chk-a1-ia-mail"><input type="checkbox" id="chk-a1-ia-mail"></label>
+            <div class="check-content">
+              <label class="check-label" for="chk-a1-ia-mail">Verificar envío del correo obligatorio: Ciencia de Datos e IA</label>
+              <p class="check-detail">Revisar en Enviados de Gmail que el correo a <code>carreras.ditp@upc.edu.ar</code> tenga el analítico en PDF adjunto y respete asunto y nombre de archivo.</p>
+              <div class="check-meta"><span class="tag">Ciencia de Datos e IA</span><span class="tag tag-priority">Sin acuse de recibo</span></div>
+            </div>
+          </li>
+          <li class="checklist-item" data-careers="fs">
+            <label class="check-hit" for="chk-a1-fs-siu"><input type="checkbox" id="chk-a1-fs-siu"></label>
+            <div class="check-content">
+              <label class="check-label" for="chk-a1-fs-siu">Guardar comprobante SIU Guaraní: Programación Full Stack</label>
+              <p class="check-detail">Verificar carga de DNI o pasaporte y foto carnet digital en PDF en el formulario online.</p>
+              <div class="check-meta"><span class="tag">Full Stack</span></div>
+            </div>
+          </li>
+          <li class="checklist-item" data-careers="fs">
+            <label class="check-hit" for="chk-a1-fs-mail"><input type="checkbox" id="chk-a1-fs-mail"></label>
+            <div class="check-content">
+              <label class="check-label" for="chk-a1-fs-mail">Verificar envío del correo obligatorio: Programación Full Stack</label>
+              <p class="check-detail">Revisar en Enviados de Gmail que el correo a <code>coord.fullstack.fcshe@upc.edu.ar</code> tenga el analítico en PDF adjunto y respete asunto y nombre de archivo.</p>
+              <div class="check-meta"><span class="tag">Full Stack</span><span class="tag tag-priority">Sin acuse de recibo</span></div>
+            </div>
+          </li>
+        </ul>
+      </details>
+
+      <details class="checklist-group" data-group="a2" open>
+        <summary class="checklist-group-header">
+          <span class="summary-title-row">
+            <span class="chevron" aria-hidden="true">&#9656;</span>
+            <h3>Etapa A2 · CIEU, estudio y exámenes</h3>
+          </span>
+          <span class="summary-meta">
+            <span>Febrero y marzo 2027</span>
+            <span class="stage-counter" data-stage-counter="a2">0 / 10</span>
+          </span>
+        </summary>
+        <ul class="checklist-items">
+          <li class="checklist-item" data-careers="ciber">
+            <label class="check-hit" for="chk-a2-ciber-form"><input type="checkbox" id="chk-a2-ciber-form"></label>
+            <div class="check-content">
+              <label class="check-label" for="chk-a2-ciber-form">Anotarse al turno de examen presencial de Ciberseguridad</label>
+              <p class="check-detail">Completar <a href="https://forms.gle/62pf8JNuGcauqkpw6" target="_blank" rel="noopener noreferrer">formulario oficial de Ciberseguridad</a> (asignación por orden de registro según cupo áulico).</p>
+              <div class="check-meta"><span class="tag">Ciberseguridad</span><span class="tag tag-priority">Prioritario</span></div>
+            </div>
+          </li>
+          <li class="checklist-item" data-careers="ia">
+            <label class="check-hit" for="chk-a2-ia-form"><input type="checkbox" id="chk-a2-ia-form"></label>
+            <div class="check-content">
+              <label class="check-label" for="chk-a2-ia-form">Anotarse al turno de examen presencial de Ciencia de Datos e IA</label>
+              <p class="check-detail">Completar <a href="https://forms.gle/4gWvgr6eFz9HsrXy6" target="_blank" rel="noopener noreferrer">formulario oficial de Ciencia de Datos e IA</a> (asignación por orden de registro según cupo áulico).</p>
+              <div class="check-meta"><span class="tag">Ciencia de Datos e IA</span><span class="tag tag-priority">Prioritario</span></div>
+            </div>
+          </li>
+          <li class="checklist-item" data-careers="vj,ciber,ia,fs">
+            <label class="check-hit" for="chk-a2-material"><input type="checkbox" id="chk-a2-material"></label>
+            <div class="check-content">
+              <label class="check-label" for="chk-a2-material">Descargar y organizar el material de estudio del CIEU 2027</label>
+              <p class="check-detail">
+                Portal FAD: <a href="https://ingreso.upc.edu.ar/" target="_blank" rel="noopener noreferrer">ingreso.upc.edu.ar</a>.
+                Material FCSHE: <a href="https://ingreso.upc.edu.ar/material-cieu-2027/" target="_blank" rel="noopener noreferrer">ingreso.upc.edu.ar/material-cieu-2027</a>.
+              </p>
+              <div class="check-meta"><span class="tag">Las 4 propuestas</span></div>
+            </div>
+          </li>
+          <li class="checklist-item" data-careers="ciber">
+            <label class="check-hit" for="chk-a2-ciber-moodle"><input type="checkbox" id="chk-a2-ciber-moodle"></label>
+            <div class="check-content">
+              <label class="check-label" for="chk-a2-ciber-moodle">Completar el 100% del aula virtual Moodle de Ciberseguridad (15/02 al 26/02)</label>
+              <p class="check-detail">Abre el lunes 15/02/2027 a las 14:00 hs. Requisito obligatorio para rendir el examen presencial.</p>
+              <div class="check-meta"><span class="tag">Ciberseguridad</span></div>
+            </div>
+          </li>
+          <li class="checklist-item" data-careers="ia">
+            <label class="check-hit" for="chk-a2-ia-moodle"><input type="checkbox" id="chk-a2-ia-moodle"></label>
+            <div class="check-content">
+              <label class="check-label" for="chk-a2-ia-moodle">Completar el 100% del aula virtual Moodle de Ciencia de Datos e IA (15/02 al 26/02)</label>
+              <p class="check-detail">Abre el lunes 15/02/2027 a las 14:00 hs. Requisito obligatorio para rendir el examen presencial.</p>
+              <div class="check-meta"><span class="tag">Ciencia de Datos e IA</span></div>
+            </div>
+          </li>
+          <li class="checklist-item" data-careers="vj">
+            <label class="check-hit" for="chk-a2-vj-cieu"><input type="checkbox" id="chk-a2-vj-cieu"></label>
+            <div class="check-content">
+              <label class="check-label" for="chk-a2-vj-cieu">Completar módulos 0, 1, 2 y 3 del CIEU de Videojuegos (FAD)</label>
+              <p class="check-detail">Módulos 0 a 2 de lectura autogestionada y Módulo 3 (Introducción al Desarrollo y Producción de Videojuegos) con actividades y cuestionarios en Moodle.</p>
+              <div class="check-meta"><span class="tag">Videojuegos · Fechas a confirmar</span></div>
+            </div>
+          </li>
+          <li class="checklist-item" data-careers="fs">
+            <label class="check-hit" for="chk-a2-fs-cieu"><input type="checkbox" id="chk-a2-fs-cieu"></label>
+            <div class="check-content">
+              <label class="check-label" for="chk-a2-fs-cieu">Realizar el CIEU de Programación Full Stack</label>
+              <p class="check-detail">Seguir el correo de Gmail para la confirmación de fechas, horarios y plataforma (figuran como DEFINIR en el instructivo).</p>
+              <div class="check-meta"><span class="tag">Full Stack · Fechas a definir</span></div>
+            </div>
+          </li>
+          <li class="checklist-item" data-careers="ciber">
+            <label class="check-hit" for="chk-a2-ciber-exam"><input type="checkbox" id="chk-a2-ciber-exam"></label>
+            <div class="check-content">
+              <label class="check-label" for="chk-a2-ciber-exam">Rendir examen presencial de Ciberseguridad (lunes 08/03/2027)</label>
+              <p class="check-detail">Asistir con DNI a Av. Cjal. Felipe Belardinelli 2945 en la mesa y horario asignados.</p>
+              <div class="check-meta"><span class="tag">Ciberseguridad</span></div>
+            </div>
+          </li>
+          <li class="checklist-item" data-careers="ia">
+            <label class="check-hit" for="chk-a2-ia-exam"><input type="checkbox" id="chk-a2-ia-exam"></label>
+            <div class="check-content">
+              <label class="check-label" for="chk-a2-ia-exam">Rendir examen presencial de Ciencia de Datos e IA (martes 09/03/2027)</label>
+              <p class="check-detail">Asistir con DNI a Av. Cjal. Felipe Belardinelli 2945. Tener presente la ventana vespertina de matriculación de Full Stack en Defensa 60 (18:30 a 20:30 hs).</p>
+              <div class="check-meta"><span class="tag">Ciencia de Datos e IA</span></div>
+            </div>
+          </li>
+          <li class="checklist-item" data-careers="ciber,ia">
+            <label class="check-hit" for="chk-a2-lom"><input type="checkbox" id="chk-a2-lom"></label>
+            <div class="check-content">
+              <label class="check-label" for="chk-a2-lom">Revisar Lista de Orden de Mérito (LOM) el viernes 12/03/2027</label>
+              <p class="check-detail">Se publica en el Aula Virtual. Anotar la franja horaria exacta asignada para presentar el legajo el 15/03 o 16/03.</p>
+              <div class="check-meta"><span class="tag">Ciberseguridad</span><span class="tag">Ciencia de Datos e IA</span></div>
+            </div>
+          </li>
+        </ul>
+      </details>
+
+      <details class="checklist-group" data-group="b" open>
+        <summary class="checklist-group-header">
+          <span class="summary-title-row">
+            <span class="chevron" aria-hidden="true">&#9656;</span>
+            <h3>Etapa B · Carpeta física de matriculación</h3>
+          </span>
+          <span class="summary-meta">
+            <span>Un juego por carrera a matricular</span>
+            <span class="stage-counter" data-stage-counter="b">0 / 11</span>
+          </span>
+        </summary>
+        <ul class="checklist-items">
+          <li class="checklist-item" data-careers="vj,ciber,ia,fs">
+            <label class="check-hit" for="chk-b-dni"><input type="checkbox" id="chk-b-dni"></label>
+            <div class="check-content">
+              <label class="check-label" for="chk-b-dni">DNI original actualizado y fotocopia frente y dorso</label>
+              <p class="check-detail">Requisito común en todas las propuestas.</p>
+              <div class="check-meta"><span class="tag">Las 4 propuestas</span></div>
+            </div>
+          </li>
+          <li class="checklist-item" data-careers="vj,ciber,ia,fs">
+            <label class="check-hit" for="chk-b-partida"><input type="checkbox" id="chk-b-partida"></label>
+            <div class="check-content">
+              <label class="check-label" for="chk-b-partida">Partida de nacimiento legalizada y actualizada</label>
+              <p class="check-detail">Trámite digital en Córdoba mediante <a href="https://cidi.cba.gov.ar/portal-publico/" target="_blank" rel="noopener noreferrer">Ciudadano Digital (CiDi)</a>.</p>
+              <div class="check-meta"><span class="tag">Las 4 propuestas</span></div>
+            </div>
+          </li>
+          <li class="checklist-item" data-careers="vj,ciber,ia,fs">
+            <label class="check-hit" for="chk-b-analitico"><input type="checkbox" id="chk-b-analitico"></label>
+            <div class="check-content">
+              <label class="check-label" for="chk-b-analitico">Certificado Analítico Secundario o constancia según perfil</label>
+              <p class="check-detail">En FCSHE: fotocopia legalizada del analítico definitivo (o constancia original en trámite). En FAD: original y copia.</p>
+              <div class="check-meta"><span class="tag">Las 4 propuestas</span></div>
+            </div>
+          </li>
+          <li class="checklist-item" data-careers="ciber,ia,fs">
+            <label class="check-hit" for="chk-b-cue"><input type="checkbox" id="chk-b-cue"></label>
+            <div class="check-content">
+              <label class="check-label" for="chk-b-cue">Clave Única de Establecimiento (CUE) del colegio secundario</label>
+              <p class="check-detail">Obligatorio para las tres carreras de FCSHE. Si no figura impreso en el analítico, pedir constancia en la escuela.</p>
+              <div class="check-meta"><span class="tag">FCSHE (3 carreras)</span></div>
+            </div>
+          </li>
+          <li class="checklist-item" data-careers="vj,ciber,ia,fs">
+            <label class="check-hit" for="chk-b-cuil"><input type="checkbox" id="chk-b-cuil"></label>
+            <div class="check-content">
+              <label class="check-label" for="chk-b-cuil">Constancia de CUIL emitida por ANSES</label>
+              <p class="check-detail">Descargar e imprimir desde el sitio web de ANSES.</p>
+              <div class="check-meta"><span class="tag">Las 4 propuestas</span></div>
+            </div>
+          </li>
+          <li class="checklist-item" data-careers="vj,ciber,ia,fs">
+            <label class="check-hit" for="chk-b-fotos"><input type="checkbox" id="chk-b-fotos"></label>
+            <div class="check-content">
+              <label class="check-label" for="chk-b-fotos">Dos (2) fotos carnet 4 x 4 por cada legajo</label>
+              <p class="check-detail">Preparar un par de fotos por cada carrera en la que te matricules.</p>
+              <div class="check-meta"><span class="tag">Las 4 propuestas</span></div>
+            </div>
+          </li>
+          <li class="checklist-item" data-careers="vj,ciber,ia,fs">
+            <label class="check-hit" for="chk-b-medica"><input type="checkbox" id="chk-b-medica"></label>
+            <div class="check-content">
+              <label class="check-label" for="chk-b-medica">Ficha Médica Simple firmada y sellada por médico</label>
+              <p class="check-detail">
+                Institución pública o privada (con certificado adjunto si hay patología o medicación crónica).
+                FAD (DOCX): <a href="http://ingreso.upc.edu.ar/wp-content/uploads/2025/11/FichaMedica-SIMPLE.docx" target="_blank" rel="noopener noreferrer">FichaMedica-SIMPLE.docx</a>.
+                FCSHE (PDF): <a href="http://ingreso.upc.edu.ar/wp-content/uploads/2026/11/Ficha_Medica_SIMPLE_2027.pdf" target="_blank" rel="noopener noreferrer">Ficha_Medica_SIMPLE_2027.pdf</a>.
+              </p>
+              <div class="check-meta"><span class="tag">Las 4 propuestas</span><span class="tag tag-priority">Adelantar turno</span></div>
+            </div>
+          </li>
+          <li class="checklist-item" data-careers="vj,ciber,ia,fs">
+            <label class="check-hit" for="chk-b-comprobante"><input type="checkbox" id="chk-b-comprobante"></label>
+            <div class="check-content">
+              <label class="check-label" for="chk-b-comprobante">Comprobante impreso de preinscripción finalizada</label>
+              <p class="check-detail">Exigido en la lista de Videojuegos (FAD) y recomendable llevarlo también en FCSHE.</p>
+              <div class="check-meta"><span class="tag">Obligatorio FAD · Respaldo FCSHE</span></div>
+            </div>
+          </li>
+          <li class="checklist-item" data-careers="fs">
+            <label class="check-hit" for="chk-b-fs-entrega"><input type="checkbox" id="chk-b-fs-entrega"></label>
+            <div class="check-content">
+              <label class="check-label" for="chk-b-fs-entrega">Entregar carpeta física: Programación Full Stack (09/03 al 12/03)</label>
+              <p class="check-detail">De <code>18:30 a 20:30 hs</code> en Escuela Marta Juana (FCSHE), Defensa 60.</p>
+              <div class="check-meta"><span class="tag">Full Stack</span></div>
+            </div>
+          </li>
+          <li class="checklist-item" data-careers="ciber,ia">
+            <label class="check-hit" for="chk-b-ditp-entrega"><input type="checkbox" id="chk-b-ditp-entrega"></label>
+            <div class="check-content">
+              <label class="check-label" for="chk-b-ditp-entrega">Entregar carpeta física: Ciberseguridad y/o IA (15/03 y 16/03)</label>
+              <p class="check-detail">Mesa de entrada en Av. Cjal. Felipe Belardinelli 2945, en la franja informada con la LOM.</p>
+              <div class="check-meta"><span class="tag">Ciberseguridad</span><span class="tag">Ciencia de Datos e IA</span></div>
+            </div>
+          </li>
+          <li class="checklist-item" data-careers="vj">
+            <label class="check-hit" for="chk-b-vj-entrega"><input type="checkbox" id="chk-b-vj-entrega"></label>
+            <div class="check-content">
+              <label class="check-label" for="chk-b-vj-entrega">Entregar carpeta física: Videojuegos (FAD)</label>
+              <p class="check-detail">Al finalizar el CIEU, en Campus Sur, Av. Pablo Ricchieri 1955 (Escuela Figueroa Alcorta), lunes a viernes de <code>9:30 a 16:00 hs</code>.</p>
+              <div class="check-meta"><span class="tag">Videojuegos · Tras CIEU</span></div>
+            </div>
+          </li>
+        </ul>
+      </details>
+
+      <details class="checklist-group" data-group="c" open>
+        <summary class="checklist-group-header">
+          <span class="summary-title-row">
+            <span class="chevron" aria-hidden="true">&#9656;</span>
+            <h3>Etapa C · Autogestión e inscripción a materias</h3>
+          </span>
+          <span class="summary-meta">
+            <span>Marzo 2027</span>
+            <span class="stage-counter" data-stage-counter="c">0 / 4</span>
+          </span>
+        </summary>
+        <ul class="checklist-items">
+          <li class="checklist-item" data-careers="vj,ciber,ia,fs">
+            <label class="check-hit" for="chk-c-usuario"><input type="checkbox" id="chk-c-usuario"></label>
+            <div class="check-content">
+              <label class="check-label" for="chk-c-usuario">Activar usuario y clave de estudiante en SIU Guaraní UPC</label>
+              <p class="check-detail">Se habilita en el módulo de autogestión una vez asentada la matriculación inicial.</p>
+              <div class="check-meta"><span class="tag">Las 4 propuestas</span></div>
+            </div>
+          </li>
+          <li class="checklist-item" data-careers="fs">
+            <label class="check-hit" for="chk-c-fs-mat"><input type="checkbox" id="chk-c-fs-mat"></label>
+            <div class="check-content">
+              <label class="check-label" for="chk-c-fs-mat">Inscribirse a materias de Programación Full Stack (13/03 al 19/03/2027)</label>
+              <p class="check-detail">Inicio de clases confirmado para el jueves <code>25/03/2027</code>.</p>
+              <div class="check-meta"><span class="tag">Full Stack</span></div>
+            </div>
+          </li>
+          <li class="checklist-item" data-careers="ciber,ia">
+            <label class="check-hit" for="chk-c-ditp-mat"><input type="checkbox" id="chk-c-ditp-mat"></label>
+            <div class="check-content">
+              <label class="check-label" for="chk-c-ditp-mat">Inscribirse a materias de Ciberseguridad y/o IA (19/03 al 22/03/2027)</label>
+              <p class="check-detail">Inicio de clases en la semana del <code>22/03/2027</code>.</p>
+              <div class="check-meta"><span class="tag">Ciberseguridad</span><span class="tag">Ciencia de Datos e IA</span></div>
+            </div>
+          </li>
+          <li class="checklist-item" data-careers="vj">
+            <label class="check-hit" for="chk-c-vj-mat"><input type="checkbox" id="chk-c-vj-mat"></label>
+            <div class="check-content">
+              <label class="check-label" for="chk-c-vj-mat">Inscribirse a materias de Videojuegos (FAD)</label>
+              <p class="check-detail">Fechas de inscripción e inicio de cursado pendientes de confirmación por la FAD.</p>
+              <div class="check-meta"><span class="tag">Videojuegos · A confirmar</span></div>
+            </div>
+          </li>
+        </ul>
+      </details>
+    </section>
+
+    <section id="planes" class="doc-section print-break">
+      <div class="section-head">
+        <h2>Planes de estudio y carga horaria</h2>
+        <div class="section-tools">
+          <button type="button" class="btn" id="toggle-plans-btn">Expandir los 4 planes</button>
+        </div>
+      </div>
+      <p class="section-lead">
+        Tocá cada carrera para desplegar su malla completa año por año. En móvil cada materia se acomoda como ficha de dos líneas sin cortar nombres ni pedir scroll lateral.
+      </p>
+
+      <div class="table-wrap compare-hours">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Propuesta</th>
+              <th scope="col">Duración</th>
+              <th scope="col">Materias</th>
+              <th scope="col">Carga total</th>
+              <th scope="col">Prom. semanal</th>
+              <th scope="col">Prácticas</th>
+              <th scope="col">Inglés egreso</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr data-careers="vj">
+              <td><strong>Videojuegos</strong> <span class="tag">FAD</span></td>
+              <td data-label="Duración">2 años (8 an. + 10 sem.)</td>
+              <td class="mono" data-label="Materias">18 UC</td>
+              <td data-label="Carga total"><strong>1.168 h IP</strong> + 1.832 h TAE = 3.000 h TTE (<strong>120 CRE</strong>)</td>
+              <td data-label="Prom. semanal">~18,25 h IP/sem</td>
+              <td data-label="Prácticas">2 UC (128 h IP / 375 h TTE)</td>
+              <td data-label="Inglés egreso">No exige</td>
+            </tr>
+            <tr data-careers="ciber">
+              <td><strong>Ciberseguridad</strong> <span class="tag">FCSHE</span></td>
+              <td data-label="Duración">3 años (6 semestres)</td>
+              <td class="mono" data-label="Materias">29 UC</td>
+              <td data-label="Carga total"><strong>1.376 h reloj</strong></td>
+              <td data-label="Prom. semanal">~14,33 h/sem</td>
+              <td data-label="Prácticas">4 UC (144 h reloj)</td>
+              <td data-label="Inglés egreso">Suficiencia oblig.</td>
+            </tr>
+            <tr data-careers="ia">
+              <td><strong>Ciencia de Datos e IA</strong> <span class="tag">FCSHE</span></td>
+              <td data-label="Duración">3 años (6 semestres)</td>
+              <td class="mono" data-label="Materias">26 UC</td>
+              <td data-label="Carga total"><strong>1.616 h reloj</strong></td>
+              <td data-label="Prom. semanal">~16,83 h/sem</td>
+              <td data-label="Prácticas">1 UC (64 h reloj)</td>
+              <td data-label="Inglés egreso">Suficiencia oblig.</td>
+            </tr>
+            <tr data-careers="fs">
+              <td><strong>Programación Full Stack</strong> <span class="tag">FCSHE</span></td>
+              <td data-label="Duración">3 años (6 semestres)</td>
+              <td class="mono" data-label="Materias">29 UC</td>
+              <td data-label="Carga total"><strong>1.696 h reloj</strong></td>
+              <td data-label="Prom. semanal">~17,67 h/sem</td>
+              <td data-label="Prácticas">1 UC (96 h reloj, Trabajo Final)</td>
+              <td data-label="Inglés egreso">Suficiencia oblig.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <details class="plan-card" data-careers="vj" open>
+        <summary class="plan-card-header">
+          <span class="summary-title-row">
+            <span class="chevron" aria-hidden="true">&#9656;</span>
+            <h3>Desarrollo y Producción de Videojuegos</h3>
+          </span>
+          <span class="tag-stack">
+            <span class="tag">FAD · 2 años · 18 UC</span>
+            <span class="tag">RR 626/2026</span>
+          </span>
+        </summary>
+        <div class="plan-card-body">
+          <p class="plan-meta">
+            Modalidad 100% presencial. 1.168 h de Interacción Pedagógica (IP) + 1.832 h de Trabajo Autónomo (TAE) = 3.000 h de Trabajo Total (TTE), equivalentes a 120 créditos CRE. Sin examen de inglés.
+          </p>
+          <h4>Primer Año (9 UC · 592 h IP / 908 h TAE / 1.500 h TTE / 60 CRE)</h4>
+          <div class="plan-table-wrap">
+            <table class="plan-table">
+              <thead>
+                <tr>
+                  <th scope="col">Cód.</th>
+                  <th scope="col">Unidad curricular</th>
+                  <th scope="col">Régimen</th>
+                  <th scope="col">Formato</th>
+                  <th scope="col">IP sem.</th>
+                  <th scope="col">IP tot.</th>
+                  <th scope="col">TAE</th>
+                  <th scope="col">TTE</th>
+                  <th scope="col">CRE</th>
+                  <th scope="col">Condición</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td class="num uc-code">01</td><td class="uc-name">Programación de Entornos Virtuales 1</td><td class="uc-chip" data-label="Régimen">Anual</td><td class="uc-chip">Asignatura</td><td class="num uc-chip" data-label="Sem">3 h</td><td class="num uc-chip" data-label="IP">96 h</td><td class="num uc-chip" data-label="TAE">129 h</td><td class="num uc-chip" data-label="TTE">225 h</td><td class="num uc-chip" data-label="CRE">9</td><td class="cond uc-chip">Prom. / Reg. / Libre</td></tr>
+                <tr><td class="num uc-code">02</td><td class="uc-name">Arte Digital 1</td><td class="uc-chip" data-label="Régimen">Anual</td><td class="uc-chip">Asignatura</td><td class="num uc-chip" data-label="Sem">3 h</td><td class="num uc-chip" data-label="IP">96 h</td><td class="num uc-chip" data-label="TAE">129 h</td><td class="num uc-chip" data-label="TTE">225 h</td><td class="num uc-chip" data-label="CRE">9</td><td class="cond uc-chip">Prom. / Reg. / Libre</td></tr>
+                <tr><td class="num uc-code">03</td><td class="uc-name">Diseño de Videojuegos 1</td><td class="uc-chip" data-label="Régimen">Anual</td><td class="uc-chip">Asignatura</td><td class="num uc-chip" data-label="Sem">3 h</td><td class="num uc-chip" data-label="IP">96 h</td><td class="num uc-chip" data-label="TAE">129 h</td><td class="num uc-chip" data-label="TTE">225 h</td><td class="num uc-chip" data-label="CRE">9</td><td class="cond uc-chip">Prom. / Reg. / Libre</td></tr>
+                <tr><td class="num uc-code">04</td><td class="uc-name">Producción de Videojuegos 1</td><td class="uc-chip" data-label="Régimen">Anual</td><td class="uc-chip">Práctica Prof.</td><td class="num uc-chip" data-label="Sem">3 h</td><td class="num uc-chip" data-label="IP">96 h</td><td class="num uc-chip" data-label="TAE">129 h</td><td class="num uc-chip" data-label="TTE">225 h</td><td class="num uc-chip" data-label="CRE">9</td><td class="cond uc-chip">Prom. / Reg.</td></tr>
+                <tr><td class="num uc-code">05</td><td class="uc-name">Ética Profesional</td><td class="uc-chip" data-label="Régimen">1° sem.</td><td class="uc-chip">Asignatura</td><td class="num uc-chip" data-label="Sem">2 h</td><td class="num uc-chip" data-label="IP">32 h</td><td class="num uc-chip" data-label="TAE">68 h</td><td class="num uc-chip" data-label="TTE">100 h</td><td class="num uc-chip" data-label="CRE">4</td><td class="cond uc-chip">Prom. / Reg. / Libre</td></tr>
+                <tr><td class="num uc-code">06</td><td class="uc-name">Música y Efectos Sonoros 1</td><td class="uc-chip" data-label="Régimen">1° sem.</td><td class="uc-chip">Taller</td><td class="num uc-chip" data-label="Sem">3 h</td><td class="num uc-chip" data-label="IP">48 h</td><td class="num uc-chip" data-label="TAE">127 h</td><td class="num uc-chip" data-label="TTE">175 h</td><td class="num uc-chip" data-label="CRE">7</td><td class="cond uc-chip">Prom. / Reg.</td></tr>
+                <tr><td class="num uc-code">07</td><td class="uc-name">Lectura y Escritura Académicas</td><td class="uc-chip" data-label="Régimen">1° sem.</td><td class="uc-chip">Asignatura</td><td class="num uc-chip" data-label="Sem">2 h</td><td class="num uc-chip" data-label="IP">32 h</td><td class="num uc-chip" data-label="TAE">18 h</td><td class="num uc-chip" data-label="TTE">50 h</td><td class="num uc-chip" data-label="CRE">2</td><td class="cond uc-chip">Prom. / Reg. / Libre</td></tr>
+                <tr><td class="num uc-code">08</td><td class="uc-name">Calidad y Testeo 1</td><td class="uc-chip" data-label="Régimen">2° sem.</td><td class="uc-chip">Asignatura</td><td class="num uc-chip" data-label="Sem">3 h</td><td class="num uc-chip" data-label="IP">48 h</td><td class="num uc-chip" data-label="TAE">127 h</td><td class="num uc-chip" data-label="TTE">175 h</td><td class="num uc-chip" data-label="CRE">7</td><td class="cond uc-chip">Prom. / Reg. / Libre</td></tr>
+                <tr><td class="num uc-code">09</td><td class="uc-name">Propiedad Intelectual</td><td class="uc-chip" data-label="Régimen">2° sem.</td><td class="uc-chip">Asignatura</td><td class="num uc-chip" data-label="Sem">3 h</td><td class="num uc-chip" data-label="IP">48 h</td><td class="num uc-chip" data-label="TAE">52 h</td><td class="num uc-chip" data-label="TTE">100 h</td><td class="num uc-chip" data-label="CRE">4</td><td class="cond uc-chip">Prom. / Reg. / Libre</td></tr>
+                <tr class="row-total"><td class="num uc-code">-</td><td class="uc-name">Subtotal 1° Año (9 UC)</td><td class="uc-chip">4 An. / 5 Sem.</td><td class="uc-chip" data-empty="true">-</td><td class="num uc-chip" data-label="Sem">19 / 18 h</td><td class="num uc-chip" data-label="IP">592 h</td><td class="num uc-chip" data-label="TAE">908 h</td><td class="num uc-chip" data-label="TTE">1.500 h</td><td class="num uc-chip" data-label="CRE">60</td><td class="cond uc-chip" data-empty="true">-</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h4>Segundo Año (9 UC · 576 h IP / 924 h TAE / 1.500 h TTE / 60 CRE)</h4>
+          <div class="plan-table-wrap">
+            <table class="plan-table">
+              <thead>
+                <tr>
+                  <th scope="col">Cód.</th>
+                  <th scope="col">Unidad curricular</th>
+                  <th scope="col">Régimen</th>
+                  <th scope="col">Formato</th>
+                  <th scope="col">IP sem.</th>
+                  <th scope="col">IP tot.</th>
+                  <th scope="col">TAE</th>
+                  <th scope="col">TTE</th>
+                  <th scope="col">CRE</th>
+                  <th scope="col">Condición</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td class="num uc-code">10</td><td class="uc-name">Programación de Entornos Virtuales 2</td><td class="uc-chip" data-label="Régimen">Anual</td><td class="uc-chip">Asignatura</td><td class="num uc-chip" data-label="Sem">4 h</td><td class="num uc-chip" data-label="IP">128 h</td><td class="num uc-chip" data-label="TAE">97 h</td><td class="num uc-chip" data-label="TTE">225 h</td><td class="num uc-chip" data-label="CRE">9</td><td class="cond uc-chip">Prom. / Reg. / Libre</td></tr>
+                <tr><td class="num uc-code">11</td><td class="uc-name">Diseño de Videojuegos 2</td><td class="uc-chip" data-label="Régimen">Anual</td><td class="uc-chip">Asignatura</td><td class="num uc-chip" data-label="Sem">3 h</td><td class="num uc-chip" data-label="IP">96 h</td><td class="num uc-chip" data-label="TAE">104 h</td><td class="num uc-chip" data-label="TTE">200 h</td><td class="num uc-chip" data-label="CRE">8</td><td class="cond uc-chip">Prom. / Reg. / Libre</td></tr>
+                <tr><td class="num uc-code">12</td><td class="uc-name">Arte Digital 2</td><td class="uc-chip" data-label="Régimen">Anual</td><td class="uc-chip">Asignatura</td><td class="num uc-chip" data-label="Sem">3 h</td><td class="num uc-chip" data-label="IP">96 h</td><td class="num uc-chip" data-label="TAE">104 h</td><td class="num uc-chip" data-label="TTE">200 h</td><td class="num uc-chip" data-label="CRE">8</td><td class="cond uc-chip">Prom. / Reg. / Libre</td></tr>
+                <tr><td class="num uc-code">13</td><td class="uc-name">Producción de Videojuegos 2</td><td class="uc-chip" data-label="Régimen">Anual</td><td class="uc-chip">Asignatura</td><td class="num uc-chip" data-label="Sem">2 h</td><td class="num uc-chip" data-label="IP">64 h</td><td class="num uc-chip" data-label="TAE">136 h</td><td class="num uc-chip" data-label="TTE">200 h</td><td class="num uc-chip" data-label="CRE">8</td><td class="cond uc-chip">Prom. / Reg. / Libre</td></tr>
+                <tr><td class="num uc-code">14</td><td class="uc-name">Negocios y Comercialización de Videojuegos</td><td class="uc-chip" data-label="Régimen">1° sem.</td><td class="uc-chip">Asignatura</td><td class="num uc-chip" data-label="Sem">2 h</td><td class="num uc-chip" data-label="IP">32 h</td><td class="num uc-chip" data-label="TAE">68 h</td><td class="num uc-chip" data-label="TTE">100 h</td><td class="num uc-chip" data-label="CRE">4</td><td class="cond uc-chip">Prom. / Reg. / Libre</td></tr>
+                <tr><td class="num uc-code">15</td><td class="uc-name">Localización de Videojuegos</td><td class="uc-chip" data-label="Régimen">1° sem.</td><td class="uc-chip">Taller</td><td class="num uc-chip" data-label="Sem">3 h</td><td class="num uc-chip" data-label="IP">48 h</td><td class="num uc-chip" data-label="TAE">102 h</td><td class="num uc-chip" data-label="TTE">150 h</td><td class="num uc-chip" data-label="CRE">6</td><td class="cond uc-chip">Prom. / Reg.</td></tr>
+                <tr><td class="num uc-code">16</td><td class="uc-name">Música y Efectos Sonoros 2</td><td class="uc-chip" data-label="Régimen">2° sem.</td><td class="uc-chip">Taller</td><td class="num uc-chip" data-label="Sem">3 h</td><td class="num uc-chip" data-label="IP">48 h</td><td class="num uc-chip" data-label="TAE">102 h</td><td class="num uc-chip" data-label="TTE">150 h</td><td class="num uc-chip" data-label="CRE">6</td><td class="cond uc-chip">Prom. / Reg.</td></tr>
+                <tr><td class="num uc-code">17</td><td class="uc-name">Práctica</td><td class="uc-chip" data-label="Régimen">2° sem.</td><td class="uc-chip">Práctica Prof.</td><td class="num uc-chip" data-label="Sem">2 h</td><td class="num uc-chip" data-label="IP">32 h</td><td class="num uc-chip" data-label="TAE">118 h</td><td class="num uc-chip" data-label="TTE">150 h</td><td class="num uc-chip" data-label="CRE">6</td><td class="cond uc-chip">Prom. / Reg.</td></tr>
+                <tr><td class="num uc-code">18</td><td class="uc-name">Calidad y Testeo 2</td><td class="uc-chip" data-label="Régimen">2° sem.</td><td class="uc-chip">Asignatura</td><td class="num uc-chip" data-label="Sem">2 h</td><td class="num uc-chip" data-label="IP">32 h</td><td class="num uc-chip" data-label="TAE">93 h</td><td class="num uc-chip" data-label="TTE">125 h</td><td class="num uc-chip" data-label="CRE">5</td><td class="cond uc-chip">Prom. / Reg. / Libre</td></tr>
+                <tr class="row-total"><td class="num uc-code">-</td><td class="uc-name">Subtotal 2° Año (9 UC)</td><td class="uc-chip">4 An. / 5 Sem.</td><td class="uc-chip" data-empty="true">-</td><td class="num uc-chip" data-label="Sem">17 / 19 h</td><td class="num uc-chip" data-label="IP">576 h</td><td class="num uc-chip" data-label="TAE">924 h</td><td class="num uc-chip" data-label="TTE">1.500 h</td><td class="num uc-chip" data-label="CRE">60</td><td class="cond uc-chip" data-empty="true">-</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="plan-note">Progresión de videojuegos 2D en 1° año a 3D en 2° año. La resolución no incluye régimen de correlatividades.</p>
+        </div>
+      </details>
+
+      <details class="plan-card plan-card-break" data-careers="ciber">
+        <summary class="plan-card-header">
+          <span class="summary-title-row">
+            <span class="chevron" aria-hidden="true">&#9656;</span>
+            <h3>Tecnicatura Universitaria en Ciberseguridad</h3>
+          </span>
+          <span class="tag-stack">
+            <span class="tag">FCSHE · 3 años · 29 UC</span>
+            <span class="tag">RR 477/2025</span>
+          </span>
+        </summary>
+        <div class="plan-card-body">
+          <p class="plan-meta">
+            Modalidad 100% presencial. 6 semestres de 16 semanas (1.376 h reloj totales). Exige aprobar examen de suficiencia de inglés para graduarse.
+          </p>
+          <h4>Primer Año (9 UC · 464 h reloj)</h4>
+          <div class="plan-table-wrap">
+            <table class="plan-table">
+              <thead>
+                <tr>
+                  <th scope="col">Cód.</th>
+                  <th scope="col">Unidad curricular</th>
+                  <th scope="col">Sem.</th>
+                  <th scope="col">Formato</th>
+                  <th scope="col">Hs/sem</th>
+                  <th scope="col">Hs tot.</th>
+                  <th scope="col">Condición</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td class="num uc-code">01</td><td class="uc-name">Matemática 1</td><td class="num uc-chip" data-label="Sem">1°</td><td class="uc-chip">Asignatura</td><td class="num uc-chip" data-label="Semanal">3 h</td><td class="num uc-chip" data-label="Total">48 h</td><td class="cond uc-chip">Prom. / Reg. / Libre</td></tr>
+                <tr><td class="num uc-code">02</td><td class="uc-name">Computación y Sistemas Operativos</td><td class="num uc-chip" data-label="Sem">1°</td><td class="uc-chip">Asignatura</td><td class="num uc-chip" data-label="Semanal">4 h</td><td class="num uc-chip" data-label="Total">64 h</td><td class="cond uc-chip">Prom. / Reg. / Libre</td></tr>
+                <tr><td class="num uc-code">03</td><td class="uc-name">Introducción a la Ciberseguridad</td><td class="num uc-chip" data-label="Sem">1°</td><td class="uc-chip">Asignatura</td><td class="num uc-chip" data-label="Semanal">3 h</td><td class="num uc-chip" data-label="Total">48 h</td><td class="cond uc-chip">Prom. / Reg. / Libre</td></tr>
+                <tr><td class="num uc-code">04</td><td class="uc-name">Comunicación Profesional</td><td class="num uc-chip" data-label="Sem">1°</td><td class="uc-chip">Asignatura</td><td class="num uc-chip" data-label="Semanal">2 h</td><td class="num uc-chip" data-label="Total">32 h</td><td class="cond uc-chip">Prom. / Reg. / Libre</td></tr>
+                <tr><td class="num uc-code">05</td><td class="uc-name">Normas y Estándares de Seguridad</td><td class="num uc-chip" data-label="Sem">1°</td><td class="uc-chip">Asignatura</td><td class="num uc-chip" data-label="Semanal">3 h</td><td class="num uc-chip" data-label="Total">48 h</td><td class="cond uc-chip">Prom. / Reg. / Libre</td></tr>
+                <tr><td class="num uc-code">06</td><td class="uc-name">Matemática 2</td><td class="num uc-chip" data-label="Sem">2°</td><td class="uc-chip">Asignatura</td><td class="num uc-chip" data-label="Semanal">4 h</td><td class="num uc-chip" data-label="Total">64 h</td><td class="cond uc-chip">Prom. / Reg. / Libre</td></tr>
+                <tr><td class="num uc-code">07</td><td class="uc-name">Programación</td><td class="num uc-chip" data-label="Sem">2°</td><td class="uc-chip">Asignatura</td><td class="num uc-chip" data-label="Semanal">4 h</td><td class="num uc-chip" data-label="Total">64 h</td><td class="cond uc-chip">Prom. / Reg.</td></tr>
+                <tr><td class="num uc-code">08</td><td class="uc-name">Redes de Computadoras</td><td class="num uc-chip" data-label="Sem">2°</td><td class="uc-chip">Asignatura</td><td class="num uc-chip" data-label="Semanal">4 h</td><td class="num uc-chip" data-label="Total">64 h</td><td class="cond uc-chip">Prom. / Reg. / Libre</td></tr>
+                <tr><td class="num uc-code">09</td><td class="uc-name">Práctica Profesionalizante 1</td><td class="num uc-chip" data-label="Sem">2°</td><td class="uc-chip">Práctica Prof.</td><td class="num uc-chip" data-label="Semanal">2 h</td><td class="num uc-chip" data-label="Total">32 h</td><td class="cond uc-chip">Prom. / Reg.</td></tr>
+                <tr class="row-total"><td class="num uc-code">-</td><td class="uc-name">Total 1° Año (9 UC)</td><td class="num uc-chip" data-empty="true">-</td><td class="uc-chip" data-empty="true">-</td><td class="num uc-chip" data-label="Semanal">15 / 14 h</td><td class="num uc-chip" data-label="Total">464 h</td><td class="cond uc-chip" data-empty="true">-</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h4>Segundo Año (11 UC · 464 h reloj)</h4>
+          <div class="plan-table-wrap">
+            <table class="plan-table">
+              <thead>
+                <tr>
+                  <th scope="col">Cód.</th>
+                  <th scope="col">Unidad curricular</th>
+                  <th scope="col">Sem.</th>
+                  <th scope="col">Formato</th>
+                  <th scope="col">Hs/sem</th>
+                  <th scope="col">Hs tot.</th>
+                  <th scope="col">Condición</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td class="num uc-code">10</td><td class="uc-name">Bases de Datos y Seguridad</td><td class="num uc-chip" data-label="Sem">1°</td><td class="uc-chip">Asignatura</td><td class="num uc-chip" data-label="Semanal">3 h</td><td class="num uc-chip" data-label="Total">48 h</td><td class="cond uc-chip">Prom. / Reg. / Libre</td></tr>
+                <tr><td class="num uc-code">11</td><td class="uc-name">Seguridad en Redes de Computadoras</td><td class="num uc-chip" data-label="Sem">1°</td><td class="uc-chip">Asignatura</td><td class="num uc-chip" data-label="Semanal">3 h</td><td class="num uc-chip" data-label="Total">48 h</td><td class="cond uc-chip">Prom. / Reg. / Libre</td></tr>
+                <tr><td class="num uc-code">12</td><td class="uc-name">Seguridad de Sistemas Operativos</td><td class="num uc-chip" data-label="Sem">1°</td><td class="uc-chip">Asignatura</td><td class="num uc-chip" data-label="Semanal">3 h</td><td class="num uc-chip" data-label="Total">48 h</td><td class="cond uc-chip">Prom. / Reg. / Libre</td></tr>
+                <tr><td class="num uc-code">13</td><td class="uc-name">Legislación en Ciberseguridad</td><td class="num uc-chip" data-label="Sem">1°</td><td class="uc-chip">Asignatura</td><td class="num uc-chip" data-label="Semanal">2 h</td><td class="num uc-chip" data-label="Total">32 h</td><td class="cond uc-chip">Prom. / Reg. / Libre</td></tr>
+                <tr><td class="num uc-code">14</td><td class="uc-name">Gestión de Proyectos</td><td class="num uc-chip" data-label="Sem">1°</td><td class="uc-chip">Asignatura</td><td class="num uc-chip" data-label="Semanal">2 h</td><td class="num uc-chip" data-label="Total">32 h</td><td class="cond uc-chip">Prom. / Reg.</td></tr>
+                <tr><td class="num uc-code">15</td><td class="uc-name">Seguridad en el Desarrollo de Aplicaciones</td><td class="num uc-chip" data-label="Sem">2°</td><td class="uc-chip">Asignatura</td><td class="num uc-chip" data-label="Semanal">3 h</td><td class="num uc-chip" data-label="Total">48 h</td><td class="cond uc-chip">Prom. / Reg. / Libre</td></tr>
+                <tr><td class="num uc-code">16</td><td class="uc-name">Análisis de Riesgos y Gestión de Incidentes</td><td class="num uc-chip" data-label="Sem">2°</td><td class="uc-chip">Asignatura</td><td class="num uc-chip" data-label="Semanal">3 h</td><td class="num uc-chip" data-label="Total">48 h</td><td class="cond uc-chip">Prom. / Reg.</td></tr>
+                <tr><td class="num uc-code">17</td><td class="uc-name">Auditoría y Pentesting</td><td class="num uc-chip" data-label="Sem">2°</td><td class="uc-chip">Asignatura</td><td class="num uc-chip" data-label="Semanal">3 h</td><td class="num uc-chip" data-label="Total">48 h</td><td class="cond uc-chip">Prom. / Reg. / Libre</td></tr>
+                <tr><td class="num uc-code">18</td><td class="uc-name">Cibercrimen y Delitos Informáticos</td><td class="num uc-chip" data-label="Sem">2°</td><td class="uc-chip">Asignatura</td><td class="num uc-chip" data-label="Semanal">3 h</td><td class="num uc-chip" data-label="Total">48 h</td><td class="cond uc-chip">Prom. / Reg. / Libre</td></tr>
+                <tr><td class="num uc-code">19</td><td class="uc-name">Clave Pública y Firma Digital</td><td class="num uc-chip" data-label="Sem">2°</td><td class="uc-chip">Asignatura</td><td class="num uc-chip" data-label="Semanal">2 h</td><td class="num uc-chip" data-label="Total">32 h</td><td class="cond uc-chip">Prom. / Reg.</td></tr>
+                <tr><td class="num uc-code">20</td><td class="uc-name">Práctica Profesionalizante 2</td><td class="num uc-chip" data-label="Sem">2°</td><td class="uc-chip">Práctica Prof.</td><td class="num uc-chip" data-label="Semanal">2 h</td><td class="num uc-chip" data-label="Total">32 h</td><td class="cond uc-chip">Prom. / Reg.</td></tr>
+                <tr class="row-total"><td class="num uc-code">-</td><td class="uc-name">Total 2° Año (11 UC)</td><td class="num uc-chip" data-empty="true">-</td><td class="uc-chip" data-empty="true">-</td><td class="num uc-chip" data-label="Semanal">13 / 16 h</td><td class="num uc-chip" data-label="Total">464 h</td><td class="cond uc-chip" data-empty="true">-</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h4>Tercer Año (9 UC · 448 h reloj)</h4>
+          <div class="plan-table-wrap">
+            <table class="plan-table">
+              <thead>
+                <tr>
+                  <th scope="col">Cód.</th>
+                  <th scope="col">Unidad curricular</th>
+                  <th scope="col">Sem.</th>
+                  <th scope="col">Formato</th>
+                  <th scope="col">Hs/sem</th>
+                  <th scope="col">Hs tot.</th>
+                  <th scope="col">Condición</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td class="num uc-code">21</td><td class="uc-name">Amenazas Emergentes y Ciberseguridad</td><td class="num uc-chip" data-label="Sem">1°</td><td class="uc-chip">Asignatura</td><td class="num uc-chip" data-label="Semanal">3 h</td><td class="num uc-chip" data-label="Total">48 h</td><td class="cond uc-chip">Prom. / Reg. / Libre</td></tr>
+                <tr><td class="num uc-code">22</td><td class="uc-name">Seguridad en la Nube</td><td class="num uc-chip" data-label="Sem">1°</td><td class="uc-chip">Asignatura</td><td class="num uc-chip" data-label="Semanal">3 h</td><td class="num uc-chip" data-label="Total">48 h</td><td class="cond uc-chip">Prom. / Reg. / Libre</td></tr>
+                <tr><td class="num uc-code">23</td><td class="uc-name">Ciberseguridad Industrial y Sistemas Críticos</td><td class="num uc-chip" data-label="Sem">1°</td><td class="uc-chip">Asignatura</td><td class="num uc-chip" data-label="Semanal">4 h</td><td class="num uc-chip" data-label="Total">64 h</td><td class="cond uc-chip">Prom. / Reg. / Libre</td></tr>
+                <tr><td class="num uc-code">24</td><td class="uc-name">Ética y Deontología Profesional</td><td class="num uc-chip" data-label="Sem">1°</td><td class="uc-chip">Asignatura</td><td class="num uc-chip" data-label="Semanal">2 h</td><td class="num uc-chip" data-label="Total">32 h</td><td class="cond uc-chip">Prom. / Reg. / Libre</td></tr>
+                <tr><td class="num uc-code">25</td><td class="uc-name">Práctica Profesionalizante 3</td><td class="num uc-chip" data-label="Sem">1°</td><td class="uc-chip">Práctica Prof.</td><td class="num uc-chip" data-label="Semanal">2 h</td><td class="num uc-chip" data-label="Total">32 h</td><td class="cond uc-chip">Prom. / Reg.</td></tr>
+                <tr><td class="num uc-code">26</td><td class="uc-name">Seguridad en Comercio Electrónico</td><td class="num uc-chip" data-label="Sem">2°</td><td class="uc-chip">Asignatura</td><td class="num uc-chip" data-label="Semanal">4 h</td><td class="num uc-chip" data-label="Total">64 h</td><td class="cond uc-chip">Prom. / Reg. / Libre</td></tr>
+                <tr><td class="num uc-code">27</td><td class="uc-name">Ciberdefensa, Ciberinteligencia y Guerra Cibernética</td><td class="num uc-chip" data-label="Sem">2°</td><td class="uc-chip">Asignatura</td><td class="num uc-chip" data-label="Semanal">3 h</td><td class="num uc-chip" data-label="Total">48 h</td><td class="cond uc-chip">Prom. / Reg. / Libre</td></tr>
+                <tr><td class="num uc-code">28</td><td class="uc-name">Ciberseguridad para Fuerzas de Seguridad y Organismos Públicos</td><td class="num uc-chip" data-label="Sem">2°</td><td class="uc-chip">Asignatura</td><td class="num uc-chip" data-label="Semanal">4 h</td><td class="num uc-chip" data-label="Total">64 h</td><td class="cond uc-chip">Prom. / Reg.</td></tr>
+                <tr><td class="num uc-code">29</td><td class="uc-name">Práctica Profesionalizante 4</td><td class="num uc-chip" data-label="Sem">2°</td><td class="uc-chip">Práctica Prof.</td><td class="num uc-chip" data-label="Semanal">3 h</td><td class="num uc-chip" data-label="Total">48 h</td><td class="cond uc-chip">Prom. / Reg.</td></tr>
+                <tr class="row-total"><td class="num uc-code">-</td><td class="uc-name">Total 3° Año (9 UC)</td><td class="num uc-chip" data-empty="true">-</td><td class="uc-chip" data-empty="true">-</td><td class="num uc-chip" data-label="Semanal">14 / 14 h</td><td class="num uc-chip" data-label="Total">448 h</td><td class="cond uc-chip" data-empty="true">-</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="plan-note">Cuatro prácticas profesionalizantes escalonadas (144 h, cerrando con Práctica Profesional Supervisada en UC 29). No figuran correlatividades en la resolución.</p>
+        </div>
+      </details>
+
+      <details class="plan-card plan-card-break" data-careers="ia">
+        <summary class="plan-card-header">
+          <span class="summary-title-row">
+            <span class="chevron" aria-hidden="true">&#9656;</span>
+            <h3>Ciencia de Datos e Inteligencia Artificial</h3>
+          </span>
+          <span class="tag-stack">
+            <span class="tag">FCSHE · 3 años · 26 UC</span>
+            <span class="tag">PDF RR 0477/2024 · Instr. RR 214/2026</span>
+          </span>
+        </summary>
+        <div class="plan-card-body">
+          <p class="plan-meta">
+            Modalidad 100% presencial. 6 semestres de 16 semanas (1.616 h reloj totales). Exige aprobar examen de suficiencia de inglés para graduarse.
+          </p>
+          <h4>Primer Año (9 UC · 576 h reloj)</h4>
+          <div class="plan-table-wrap">
+            <table class="plan-table">
+              <thead>
+                <tr>
+                  <th scope="col">Cód.</th>
+                  <th scope="col">Unidad curricular</th>
+                  <th scope="col">Sem.</th>
+                  <th scope="col">Hs/sem</th>
+                  <th scope="col">Hs tot.</th>
+                  <th scope="col">Condición</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td class="num uc-code">01</td><td class="uc-name">Bases Matemáticas para Innovación Tecnológica 1</td><td class="num uc-chip" data-label="Sem">1°</td><td class="num uc-chip" data-label="Semanal">5 h</td><td class="num uc-chip" data-label="Total">80 h</td><td class="cond uc-chip">Prom. / Reg. / Libre</td></tr>
+                <tr><td class="num uc-code">02</td><td class="uc-name">Programación 1</td><td class="num uc-chip" data-label="Sem">1°</td><td class="num uc-chip" data-label="Semanal">4 h</td><td class="num uc-chip" data-label="Total">64 h</td><td class="cond uc-chip">Prom. / Reg. / Libre</td></tr>
+                <tr><td class="num uc-code">03</td><td class="uc-name">Fundamentos de Inteligencia Artificial</td><td class="num uc-chip" data-label="Sem">1°</td><td class="num uc-chip" data-label="Semanal">4 h</td><td class="num uc-chip" data-label="Total">64 h</td><td class="cond uc-chip">Prom. / Reg. / Libre</td></tr>
+                <tr><td class="num uc-code">04</td><td class="uc-name">Estadística y Ciencia de Datos</td><td class="num uc-chip" data-label="Sem">1°</td><td class="num uc-chip" data-label="Semanal">4 h</td><td class="num uc-chip" data-label="Total">64 h</td><td class="cond uc-chip">Prom. / Reg. / Libre</td></tr>
+                <tr><td class="num uc-code">05</td><td class="uc-name">Habilidades para la Gestión</td><td class="num uc-chip" data-label="Sem">1°</td><td class="num uc-chip" data-label="Semanal">2 h</td><td class="num uc-chip" data-label="Total">32 h</td><td class="cond uc-chip">Prom. / Reg.</td></tr>
+                <tr><td class="num uc-code">06</td><td class="uc-name">Bases Matemáticas para Innovación Tecnológica 2</td><td class="num uc-chip" data-label="Sem">2°</td><td class="num uc-chip" data-label="Semanal">5 h</td><td class="num uc-chip" data-label="Total">80 h</td><td class="cond uc-chip">Prom. / Reg. / Libre</td></tr>
+                <tr><td class="num uc-code">07</td><td class="uc-name">Programación 2</td><td class="num uc-chip" data-label="Sem">2°</td><td class="num uc-chip" data-label="Semanal">4 h</td><td class="num uc-chip" data-label="Total">64 h</td><td class="cond uc-chip">Prom. / Reg.</td></tr>
+                <tr><td class="num uc-code">08</td><td class="uc-name">Machine Learning 1</td><td class="num uc-chip" data-label="Sem">2°</td><td class="num uc-chip" data-label="Semanal">4 h</td><td class="num uc-chip" data-label="Total">64 h</td><td class="cond uc-chip">Prom. / Reg. / Libre</td></tr>
+                <tr><td class="num uc-code">09</td><td class="uc-name">Procesamiento de Datos</td><td class="num uc-chip" data-label="Sem">2°</td><td class="num uc-chip" data-label="Semanal">4 h</td><td class="num uc-chip" data-label="Total">64 h</td><td class="cond uc-chip">Prom. / Reg. / Libre</td></tr>
+                <tr class="row-total"><td class="num uc-code">-</td><td class="uc-name">Total 1° Año (9 UC)</td><td class="num uc-chip" data-empty="true">-</td><td class="num uc-chip" data-label="Semanal">19 / 17 h</td><td class="num uc-chip" data-label="Total">576 h</td><td class="cond uc-chip" data-empty="true">-</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h4>Segundo Año (9 UC · 528 h reloj)</h4>
+          <div class="plan-table-wrap">
+            <table class="plan-table">
+              <thead>
+                <tr>
+                  <th scope="col">Cód.</th>
+                  <th scope="col">Unidad curricular</th>
+                  <th scope="col">Sem.</th>
+                  <th scope="col">Hs/sem</th>
+                  <th scope="col">Hs tot.</th>
+                  <th scope="col">Condición</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td class="num uc-code">10</td><td class="uc-name">Bases Matemáticas para Innovación Tecnológica 3</td><td class="num uc-chip" data-label="Sem">1°</td><td class="num uc-chip" data-label="Semanal">5 h</td><td class="num uc-chip" data-label="Total">80 h</td><td class="cond uc-chip">Prom. / Reg. / Libre</td></tr>
+                <tr><td class="num uc-code">11</td><td class="uc-name">Minería de Datos</td><td class="num uc-chip" data-label="Sem">1°</td><td class="num uc-chip" data-label="Semanal">4 h</td><td class="num uc-chip" data-label="Total">64 h</td><td class="cond uc-chip">Prom. / Reg. / Libre</td></tr>
+                <tr><td class="num uc-code">12</td><td class="uc-name">Base de Datos</td><td class="num uc-chip" data-label="Sem">1°</td><td class="num uc-chip" data-label="Semanal">4 h</td><td class="num uc-chip" data-label="Total">64 h</td><td class="cond uc-chip">Prom. / Reg. / Libre</td></tr>
+                <tr><td class="num uc-code">13</td><td class="uc-name">Machine Learning 2</td><td class="num uc-chip" data-label="Sem">1°</td><td class="num uc-chip" data-label="Semanal">4 h</td><td class="num uc-chip" data-label="Total">64 h</td><td class="cond uc-chip">Prom. / Reg. / Libre</td></tr>
+                <tr><td class="num uc-code">14</td><td class="uc-name">Redes Neuronales y Deep Learning</td><td class="num uc-chip" data-label="Sem">2°</td><td class="num uc-chip" data-label="Semanal">4 h</td><td class="num uc-chip" data-label="Total">64 h</td><td class="cond uc-chip">Prom. / Reg. / Libre</td></tr>
+                <tr><td class="num uc-code">15</td><td class="uc-name">Sensores y Datos</td><td class="num uc-chip" data-label="Sem">2°</td><td class="num uc-chip" data-label="Semanal">4 h</td><td class="num uc-chip" data-label="Total">64 h</td><td class="cond uc-chip">Prom. / Reg. / Libre</td></tr>
+                <tr><td class="num uc-code">16</td><td class="uc-name">Ciencia de Datos 1</td><td class="num uc-chip" data-label="Sem">2°</td><td class="num uc-chip" data-label="Semanal">4 h</td><td class="num uc-chip" data-label="Total">64 h</td><td class="cond uc-chip">Prom. / Reg. / Libre</td></tr>
+                <tr><td class="num uc-code">17</td><td class="uc-name">Gestión de proyectos</td><td class="num uc-chip" data-label="Sem">2°</td><td class="num uc-chip" data-label="Semanal">2 h</td><td class="num uc-chip" data-label="Total">32 h</td><td class="cond uc-chip">Prom. / Reg.</td></tr>
+                <tr><td class="num uc-code">18</td><td class="uc-name">Ética y Deontología Profesional</td><td class="num uc-chip" data-label="Sem">2°</td><td class="num uc-chip" data-label="Semanal">2 h</td><td class="num uc-chip" data-label="Total">32 h</td><td class="cond uc-chip">Prom. / Reg. / Libre</td></tr>
+                <tr class="row-total"><td class="num uc-code">-</td><td class="uc-name">Total 2° Año (9 UC)</td><td class="num uc-chip" data-empty="true">-</td><td class="num uc-chip" data-label="Semanal">17 / 16 h</td><td class="num uc-chip" data-label="Total">528 h</td><td class="cond uc-chip" data-empty="true">-</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h4>Tercer Año · Especialización (8 UC · 512 h reloj)</h4>
+          <div class="plan-table-wrap">
+            <table class="plan-table">
+              <thead>
+                <tr>
+                  <th scope="col">Cód.</th>
+                  <th scope="col">Unidad curricular</th>
+                  <th scope="col">Sem.</th>
+                  <th scope="col">Hs/sem</th>
+                  <th scope="col">Hs tot.</th>
+                  <th scope="col">Condición</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td class="num uc-code">19</td><td class="uc-name">Ciencia de Datos 2</td><td class="num uc-chip" data-label="Sem">1°</td><td class="num uc-chip" data-label="Semanal">4 h</td><td class="num uc-chip" data-label="Total">64 h</td><td class="cond uc-chip">Prom. / Reg. / Libre</td></tr>
+                <tr><td class="num uc-code">20</td><td class="uc-name">Ciberseguridad</td><td class="num uc-chip" data-label="Sem">1°</td><td class="num uc-chip" data-label="Semanal">4 h</td><td class="num uc-chip" data-label="Total">64 h</td><td class="cond uc-chip">Prom. / Reg.</td></tr>
+                <tr><td class="num uc-code">21</td><td class="uc-name">Procesamiento del Habla</td><td class="num uc-chip" data-label="Sem">1°</td><td class="num uc-chip" data-label="Semanal">4 h</td><td class="num uc-chip" data-label="Total">64 h</td><td class="cond uc-chip">Prom. / Reg. / Libre</td></tr>
+                <tr><td class="num uc-code">22</td><td class="uc-name">Procesamiento de imágenes</td><td class="num uc-chip" data-label="Sem">1°</td><td class="num uc-chip" data-label="Semanal">4 h</td><td class="num uc-chip" data-label="Total">64 h</td><td class="cond uc-chip">Prom. / Reg. / Libre</td></tr>
+                <tr><td class="num uc-code">23</td><td class="uc-name">Guiado y Control de Vehículos Autónomos</td><td class="num uc-chip" data-label="Sem">2°</td><td class="num uc-chip" data-label="Semanal">4 h</td><td class="num uc-chip" data-label="Total">64 h</td><td class="cond uc-chip">Prom. / Reg. / Libre</td></tr>
+                <tr><td class="num uc-code">24</td><td class="uc-name">Inteligencia Artificial Generativa</td><td class="num uc-chip" data-label="Sem">2°</td><td class="num uc-chip" data-label="Semanal">4 h</td><td class="num uc-chip" data-label="Total">64 h</td><td class="cond uc-chip">Prom. / Reg.</td></tr>
+                <tr><td class="num uc-code">25</td><td class="uc-name">Despliegue en Nube</td><td class="num uc-chip" data-label="Sem">2°</td><td class="num uc-chip" data-label="Semanal">4 h</td><td class="num uc-chip" data-label="Total">64 h</td><td class="cond uc-chip">Prom. / Reg. / Libre</td></tr>
+                <tr><td class="num uc-code">26</td><td class="uc-name">Práctica Profesionalizante</td><td class="num uc-chip" data-label="Sem">2°</td><td class="num uc-chip" data-label="Semanal">4 h</td><td class="num uc-chip" data-label="Total">64 h</td><td class="cond uc-chip">Prom. / Reg. / Libre</td></tr>
+                <tr class="row-total"><td class="num uc-code">-</td><td class="uc-name">Total 3° Año (8 UC)</td><td class="num uc-chip" data-empty="true">-</td><td class="num uc-chip" data-label="Semanal">16 / 16 h</td><td class="num uc-chip" data-label="Total">512 h</td><td class="cond uc-chip" data-empty="true">-</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="plan-note">Malla extraída de la RR 0477/2024; conviene verificar si la RR 214/2026 citada en el instructivo 2027 introdujo ajustes. No incluye columna de formato ni correlatividades.</p>
+        </div>
+      </details>
+
+      <details class="plan-card plan-card-break" data-careers="fs">
+        <summary class="plan-card-header">
+          <span class="summary-title-row">
+            <span class="chevron" aria-hidden="true">&#9656;</span>
+            <h3>Tecnicatura Universitaria en Programación Full Stack</h3>
+          </span>
+          <span class="tag-stack">
+            <span class="tag">FCSHE · 3 años · 29 UC</span>
+            <span class="tag">PDF RR 0479/2024 · Instr. RR 254/2026</span>
+          </span>
+        </summary>
+        <div class="plan-card-body">
+          <p class="plan-meta">
+            Modalidad 100% presencial. 6 semestres de 16 semanas (1.696 h reloj totales, la mayor carga presencial entre las cuatro). Exige aprobar examen de suficiencia de inglés para graduarse.
+          </p>
+          <h4>Primer Año (10 UC · 608 h reloj)</h4>
+          <div class="plan-table-wrap">
+            <table class="plan-table">
+              <thead>
+                <tr>
+                  <th scope="col">Cód.</th>
+                  <th scope="col">Unidad curricular</th>
+                  <th scope="col">Sem.</th>
+                  <th scope="col">Hs/sem</th>
+                  <th scope="col">Hs tot.</th>
+                  <th scope="col">Condición</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td class="num uc-code">01</td><td class="uc-name">Introducción al Análisis Sistémico</td><td class="num uc-chip" data-label="Sem">1°</td><td class="num uc-chip" data-label="Semanal">2 h</td><td class="num uc-chip" data-label="Total">32 h</td><td class="cond uc-chip">Prom. / Reg. / Libre</td></tr>
+                <tr><td class="num uc-code">02</td><td class="uc-name">Base de Datos 1</td><td class="num uc-chip" data-label="Sem">1°</td><td class="num uc-chip" data-label="Semanal">6 h</td><td class="num uc-chip" data-label="Total">96 h</td><td class="cond uc-chip">Prom. / Reg. / Libre</td></tr>
+                <tr><td class="num uc-code">03</td><td class="uc-name">Emprendedurismo</td><td class="num uc-chip" data-label="Sem">1°</td><td class="num uc-chip" data-label="Semanal">2 h</td><td class="num uc-chip" data-label="Total">32 h</td><td class="cond uc-chip">Prom. / Reg. / Libre</td></tr>
+                <tr><td class="num uc-code">04</td><td class="uc-name">Alfabetización Digital</td><td class="num uc-chip" data-label="Sem">1°</td><td class="num uc-chip" data-label="Semanal">2 h</td><td class="num uc-chip" data-label="Total">32 h</td><td class="cond uc-chip">Prom. / Reg. / Libre</td></tr>
+                <tr><td class="num uc-code">05</td><td class="uc-name">Algoritmos 1</td><td class="num uc-chip" data-label="Sem">1°</td><td class="num uc-chip" data-label="Semanal">6 h</td><td class="num uc-chip" data-label="Total">96 h</td><td class="cond uc-chip">Prom. / Reg. / Libre</td></tr>
+                <tr><td class="num uc-code">06</td><td class="uc-name">Arquitectura de Computadoras</td><td class="num uc-chip" data-label="Sem">2°</td><td class="num uc-chip" data-label="Semanal">4 h</td><td class="num uc-chip" data-label="Total">64 h</td><td class="cond uc-chip">Prom. / Reg. / Libre</td></tr>
+                <tr><td class="num uc-code">07</td><td class="uc-name">Base de Datos 2</td><td class="num uc-chip" data-label="Sem">2°</td><td class="num uc-chip" data-label="Semanal">6 h</td><td class="num uc-chip" data-label="Total">96 h</td><td class="cond uc-chip">Prom. / Reg. / Libre</td></tr>
+                <tr><td class="num uc-code">08</td><td class="uc-name">Metodologías de Resolución de Problemas</td><td class="num uc-chip" data-label="Sem">2°</td><td class="num uc-chip" data-label="Semanal">2 h</td><td class="num uc-chip" data-label="Total">32 h</td><td class="cond uc-chip">Prom. / Reg. / Libre</td></tr>
+                <tr><td class="num uc-code">09</td><td class="uc-name">Programación 1</td><td class="num uc-chip" data-label="Sem">2°</td><td class="num uc-chip" data-label="Semanal">6 h</td><td class="num uc-chip" data-label="Total">96 h</td><td class="cond uc-chip">Prom. / Reg. / Libre</td></tr>
+                <tr><td class="num uc-code">10</td><td class="uc-name">Diseños y Arquitectura de Despliegue 1</td><td class="num uc-chip" data-label="Sem">2°</td><td class="num uc-chip" data-label="Semanal">2 h</td><td class="num uc-chip" data-label="Total">32 h</td><td class="cond uc-chip">Prom. / Reg. / Libre</td></tr>
+                <tr class="row-total"><td class="num uc-code">-</td><td class="uc-name">Total 1° Año (10 UC)</td><td class="num uc-chip" data-empty="true">-</td><td class="num uc-chip" data-label="Semanal">18 / 20 h</td><td class="num uc-chip" data-label="Total">608 h</td><td class="cond uc-chip" data-empty="true">-</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h4>Segundo Año (10 UC · 576 h reloj)</h4>
+          <div class="plan-table-wrap">
+            <table class="plan-table">
+              <thead>
+                <tr>
+                  <th scope="col">Cód.</th>
+                  <th scope="col">Unidad curricular</th>
+                  <th scope="col">Sem.</th>
+                  <th scope="col">Hs/sem</th>
+                  <th scope="col">Hs tot.</th>
+                  <th scope="col">Condición</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td class="num uc-code">11</td><td class="uc-name">Diseños y Arquitectura de Despliegue 2</td><td class="num uc-chip" data-label="Sem">1°</td><td class="num uc-chip" data-label="Semanal">2 h</td><td class="num uc-chip" data-label="Total">32 h</td><td class="cond uc-chip">Prom. / Reg. / Libre</td></tr>
+                <tr><td class="num uc-code">12</td><td class="uc-name">Programación Orientada a Objetos</td><td class="num uc-chip" data-label="Sem">1°</td><td class="num uc-chip" data-label="Semanal">6 h</td><td class="num uc-chip" data-label="Total">96 h</td><td class="cond uc-chip">Prom. / Reg. / Libre</td></tr>
+                <tr><td class="num uc-code">13</td><td class="uc-name">Base de Datos 3</td><td class="num uc-chip" data-label="Sem">1°</td><td class="num uc-chip" data-label="Semanal">6 h</td><td class="num uc-chip" data-label="Total">96 h</td><td class="cond uc-chip">Prom. / Reg. / Libre</td></tr>
+                <tr><td class="num uc-code">14</td><td class="uc-name">Competencias Comunicacionales 1</td><td class="num uc-chip" data-label="Sem">1°</td><td class="num uc-chip" data-label="Semanal">2 h</td><td class="num uc-chip" data-label="Total">32 h</td><td class="cond uc-chip">Prom. / Reg. / Libre</td></tr>
+                <tr><td class="num uc-code">15</td><td class="uc-name">Programación Web</td><td class="num uc-chip" data-label="Sem">1°</td><td class="num uc-chip" data-label="Semanal">3 h</td><td class="num uc-chip" data-label="Total">48 h</td><td class="cond uc-chip">Prom. / Reg. / Libre</td></tr>
+                <tr><td class="num uc-code">16</td><td class="uc-name">Arquitectura de Internet y APIs REST</td><td class="num uc-chip" data-label="Sem">2°</td><td class="num uc-chip" data-label="Semanal">3 h</td><td class="num uc-chip" data-label="Total">48 h</td><td class="cond uc-chip">Prom. / Reg. / Libre</td></tr>
+                <tr><td class="num uc-code">17</td><td class="uc-name">Programación Extrema y Desarrollo Guiado por Pruebas</td><td class="num uc-chip" data-label="Sem">2°</td><td class="num uc-chip" data-label="Semanal">3 h</td><td class="num uc-chip" data-label="Total">48 h</td><td class="cond uc-chip">Prom. / Reg. / Libre</td></tr>
+                <tr><td class="num uc-code">18</td><td class="uc-name">Sistemas Operativos</td><td class="num uc-chip" data-label="Sem">2°</td><td class="num uc-chip" data-label="Semanal">3 h</td><td class="num uc-chip" data-label="Total">48 h</td><td class="cond uc-chip">Prom. / Reg. / Libre</td></tr>
+                <tr><td class="num uc-code">19</td><td class="uc-name">Competencias Comunicacionales 2</td><td class="num uc-chip" data-label="Sem">2°</td><td class="num uc-chip" data-label="Semanal">2 h</td><td class="num uc-chip" data-label="Total">32 h</td><td class="cond uc-chip">Prom. / Reg. / Libre</td></tr>
+                <tr><td class="num uc-code">20</td><td class="uc-name">Programación Backend</td><td class="num uc-chip" data-label="Sem">2°</td><td class="num uc-chip" data-label="Semanal">6 h</td><td class="num uc-chip" data-label="Total">96 h</td><td class="cond uc-chip">Prom. / Reg. / Libre</td></tr>
+                <tr class="row-total"><td class="num uc-code">-</td><td class="uc-name">Total 2° Año (10 UC)</td><td class="num uc-chip" data-empty="true">-</td><td class="num uc-chip" data-label="Semanal">19 / 17 h</td><td class="num uc-chip" data-label="Total">576 h</td><td class="cond uc-chip" data-empty="true">-</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h4>Tercer Año (9 UC · 512 h reloj)</h4>
+          <div class="plan-table-wrap">
+            <table class="plan-table">
+              <thead>
+                <tr>
+                  <th scope="col">Cód.</th>
+                  <th scope="col">Unidad curricular</th>
+                  <th scope="col">Sem.</th>
+                  <th scope="col">Hs/sem</th>
+                  <th scope="col">Hs tot.</th>
+                  <th scope="col">Condición</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td class="num uc-code">21</td><td class="uc-name">Gestión de Proyectos</td><td class="num uc-chip" data-label="Sem">1°</td><td class="num uc-chip" data-label="Semanal">3 h</td><td class="num uc-chip" data-label="Total">48 h</td><td class="cond uc-chip">Prom. / Reg. / Libre</td></tr>
+                <tr><td class="num uc-code">22</td><td class="uc-name">Desarrollo para Dispositivos Móviles y IoT</td><td class="num uc-chip" data-label="Sem">1°</td><td class="num uc-chip" data-label="Semanal">4 h</td><td class="num uc-chip" data-label="Total">64 h</td><td class="cond uc-chip">Prom. / Reg. / Libre</td></tr>
+                <tr><td class="num uc-code">23</td><td class="uc-name">Base de Datos 4</td><td class="num uc-chip" data-label="Sem">1°</td><td class="num uc-chip" data-label="Semanal">6 h</td><td class="num uc-chip" data-label="Total">96 h</td><td class="cond uc-chip">Prom. / Reg. / Libre</td></tr>
+                <tr><td class="num uc-code">24</td><td class="uc-name">Habilidades para la Gestión</td><td class="num uc-chip" data-label="Sem">1°</td><td class="num uc-chip" data-label="Semanal">2 h</td><td class="num uc-chip" data-label="Total">32 h</td><td class="cond uc-chip">Prom. / Reg. / Libre</td></tr>
+                <tr><td class="num uc-code">25</td><td class="uc-name">Introducción a DevOps</td><td class="num uc-chip" data-label="Sem">2°</td><td class="num uc-chip" data-label="Semanal">3 h</td><td class="num uc-chip" data-label="Total">48 h</td><td class="cond uc-chip">Prom. / Reg. / Libre</td></tr>
+                <tr><td class="num uc-code">26</td><td class="uc-name">Verificación y Validación de Programas</td><td class="num uc-chip" data-label="Sem">2°</td><td class="num uc-chip" data-label="Semanal">3 h</td><td class="num uc-chip" data-label="Total">48 h</td><td class="cond uc-chip">Prom. / Reg. / Libre</td></tr>
+                <tr><td class="num uc-code">27</td><td class="uc-name">Estadística y Ciencia de Datos</td><td class="num uc-chip" data-label="Sem">2°</td><td class="num uc-chip" data-label="Semanal">3 h</td><td class="num uc-chip" data-label="Total">48 h</td><td class="cond uc-chip">Prom. / Reg. / Libre</td></tr>
+                <tr><td class="num uc-code">28</td><td class="uc-name">Práctica Profesionalizante 1</td><td class="num uc-chip" data-label="Sem">2°</td><td class="num uc-chip" data-label="Semanal">6 h</td><td class="num uc-chip" data-label="Total">96 h</td><td class="cond uc-chip">Prom. / Reg. / Libre</td></tr>
+                <tr><td class="num uc-code">29</td><td class="uc-name">Ética y Deontología</td><td class="num uc-chip" data-label="Sem">2°</td><td class="num uc-chip" data-label="Semanal">2 h</td><td class="num uc-chip" data-label="Total">32 h</td><td class="cond uc-chip">Prom. / Reg. / Libre</td></tr>
+                <tr class="row-total"><td class="num uc-code">-</td><td class="uc-name">Total 3° Año (9 UC)</td><td class="num uc-chip" data-empty="true">-</td><td class="num uc-chip" data-label="Semanal">15 / 17 h</td><td class="num uc-chip" data-label="Total">512 h</td><td class="cond uc-chip" data-empty="true">-</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="plan-note">Incluye 384 h en Bases de Datos 1 a 4 (22,6% del plan) y Trabajo Final en UC 28. Malla extraída de la RR 0479/2024; conviene verificar si la RR 254/2026 citada en el instructivo 2027 introdujo ajustes.</p>
+        </div>
+      </details>
+    </section>
+
+    <section id="contactos" class="doc-section print-break">
+      <div class="section-head">
+        <h2>Sedes, horarios y contactos</h2>
+      </div>
+      <p class="section-lead">Canales oficiales de despacho de alumnos y recepción de legajos informados en los instructivos 2027.</p>
+
+      <div class="contacts-grid">
+        <article class="contact-card" data-careers="vj">
+          <h3>Desarrollo y Producción de Videojuegos</h3>
+          <span class="tag">Facultad de Arte y Diseño (FAD)</span>
+          <dl>
+            <dt>Despacho</dt>
+            <dd>Escuela Figueroa Alcorta (Campus Sur)</dd>
+            <dt>Dirección</dt>
+            <dd>Av. Pablo Ricchieri 1955 (Esq. Concepción Arenal), Córdoba</dd>
+            <dt>Horario</dt>
+            <dd>Lunes a viernes, 9:30 a 16:00 hs</dd>
+            <dt>Consultas</dt>
+            <dd><a href="mailto:despachoalumnos.fad@upc.edu.ar">despachoalumnos.fad@upc.edu.ar</a></dd>
+            <dt>SIU Guaraní</dt>
+            <dd><a href="mailto:preinscriptos.fad@upc.edu.ar">preinscriptos.fad@upc.edu.ar</a></dd>
+          </dl>
+        </article>
+
+        <article class="contact-card" data-careers="ciber">
+          <h3>Ciberseguridad</h3>
+          <span class="tag">FCSHE</span>
+          <dl>
+            <dt>Recepción</dt>
+            <dd>Mesa de entrada</dd>
+            <dt>Dirección</dt>
+            <dd>Av. Cjal. Felipe Belardinelli 2945, Córdoba</dd>
+            <dt>Horario</dt>
+            <dd>Lunes a viernes, 8:00 a 14:00 hs</dd>
+            <dt>Correo</dt>
+            <dd><a href="mailto:carreras.ditp@upc.edu.ar">carreras.ditp@upc.edu.ar</a></dd>
+            <dt>Teléfono</dt>
+            <dd><code>4262203</code></dd>
+          </dl>
+        </article>
+
+        <article class="contact-card" data-careers="ia">
+          <h3>Ciencia de Datos e Inteligencia Artificial</h3>
+          <span class="tag">FCSHE</span>
+          <dl>
+            <dt>Recepción</dt>
+            <dd>Mesa de entrada</dd>
+            <dt>Dirección</dt>
+            <dd>Av. Cjal. Felipe Belardinelli 2945, Córdoba</dd>
+            <dt>Horario</dt>
+            <dd>Lunes a viernes, 8:00 a 14:00 hs</dd>
+            <dt>Correo</dt>
+            <dd><a href="mailto:carreras.ditp@upc.edu.ar">carreras.ditp@upc.edu.ar</a></dd>
+            <dt>Teléfono</dt>
+            <dd><code>4262203</code></dd>
+          </dl>
+        </article>
+
+        <article class="contact-card" data-careers="fs">
+          <h3>Programación Full Stack</h3>
+          <span class="tag">FCSHE</span>
+          <dl>
+            <dt>Recepción</dt>
+            <dd>Escuela Marta Juana (FCSHE)</dd>
+            <dt>Dirección</dt>
+            <dd>Defensa 60, Córdoba</dd>
+            <dt>Matriculación</dt>
+            <dd>09/03 al 12/03/2027, 18:30 a 20:30 hs</dd>
+            <dt>Correo</dt>
+            <dd><a href="mailto:coord.fullstack.fcshe@upc.edu.ar">coord.fullstack.fcshe@upc.edu.ar</a></dd>
+            <dt>Teléfono</dt>
+            <dd>Sin número informado (s/n)</dd>
+          </dl>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <nav class="mobile-nav" aria-label="Accesos rápidos en móvil">
+    <a href="#alertas">Alertas</a>
+    <a href="#calendario">Fechas</a>
+    <a href="#checklist">Checklist</a>
+    <a href="#planes">Planes</a>
+    <a href="#contactos">Sedes</a>
+  </nav>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p><strong>Cuaderno de seguimiento UPC 2027:</strong> armado a partir de los 4 instructivos oficiales de ingreso 2027 y las 4 resoluciones rectorales.</p>
+      <p>Las casillas marcadas se guardan únicamente en el almacenamiento local del navegador en cada dispositivo. Las fechas marcadas como pendientes dependen de publicación oficial de la FAD o de la FCSHE.</p>
+    </div>
+  </footer>
+
+  <dialog id="reset-dialog" aria-labelledby="reset-dialog-title">
+    <h2 id="reset-dialog-title">Reiniciar todas las marcas</h2>
+    <p>Se van a desmarcar todas las tareas guardadas en este navegador. Podés cancelar o presionar Escape para conservar tu progreso actual.</p>
+    <div class="dialog-actions">
+      <button type="button" class="btn" id="cancel-reset-btn">Cancelar</button>
+      <button type="button" class="btn btn-quiet-danger" id="confirm-reset-btn">Sí, reiniciar marcas</button>
+    </div>
+  </dialog>
+
+  <script>
+    (function () {
+      const STORAGE_CHECK_KEY = "upc2027_checklist_v1";
+      const STORAGE_THEME_KEY = "upc2027_theme_v1";
+      const STORAGE_HIDE_DONE_KEY = "upc2027_hide_done_v1";
+
+      const htmlEl = document.documentElement;
+      const metaThemeColor = document.getElementById("meta-theme-color");
+      const themeBtn = document.getElementById("theme-toggle");
+      const printBtn = document.getElementById("print-btn");
+      const openResetBtn = document.getElementById("open-reset-btn");
+      const resetDialog = document.getElementById("reset-dialog");
+      const cancelResetBtn = document.getElementById("cancel-reset-btn");
+      const confirmResetBtn = document.getElementById("confirm-reset-btn");
+
+      const filterBtns = Array.from(document.querySelectorAll(".filter-btn"));
+      const hideDoneBtn = document.getElementById("hide-done-btn");
+      const showDoneInlineBtn = document.getElementById("show-done-inline");
+      const showAllFromMarchBtn = document.getElementById("show-all-from-march");
+      const toggleStagesBtn = document.getElementById("toggle-stages-btn");
+      const togglePlansBtn = document.getElementById("toggle-plans-btn");
+
+      const checkboxes = Array.from(document.querySelectorAll('.checklist-item input[type="checkbox"]'));
+      const stageDetails = Array.from(document.querySelectorAll("details.checklist-group"));
+      const planDetails = Array.from(document.querySelectorAll("details.plan-card"));
+      const progressText = document.getElementById("progress-text");
+      const progressPct = document.getElementById("progress-pct");
+      const progressBar = document.getElementById("progress-bar");
+      const progressFill = document.getElementById("progress-fill");
+      const marchEmpty = document.getElementById("march-empty");
+      const marchShell = document.getElementById("march-shell");
+      const checklistDoneEmpty = document.getElementById("checklist-done-empty");
+
+      let activeFilter = "all";
+      let hideCompleted = false;
+
+      function readStorage(key) {
+        try {
+          return localStorage.getItem(key);
+        } catch (err) {
+          return null;
+        }
+      }
+
+      function writeStorage(key, value) {
+        try {
+          localStorage.setItem(key, value);
+        } catch (err) {
+          // Storage blocked in restricted browsing mode
+        }
+      }
+
+      function applyTheme(theme) {
+        const isDark = theme === "dark";
+        htmlEl.setAttribute("data-theme", isDark ? "dark" : "light");
+        themeBtn.setAttribute("aria-pressed", String(isDark));
+        themeBtn.textContent = isDark ? "Modo claro" : "Modo oscuro";
+        if (metaThemeColor) {
+          metaThemeColor.setAttribute("content", isDark ? "#151412" : "#F5F2EB");
+        }
+      }
+
+      function matchesCareer(el, filter) {
+        if (filter === "all") return true;
+        const raw = el.getAttribute("data-careers") || "";
+        if (!raw) return true;
+        return raw.split(",").some(function (part) {
+          return part.trim() === filter;
+        });
+      }
+
+      function saveCheckState() {
+        const state = {};
+        checkboxes.forEach(function (cb) {
+          state[cb.id] = cb.checked;
+        });
+        writeStorage(STORAGE_CHECK_KEY, JSON.stringify(state));
+      }
+
+      function loadCheckState() {
+        let state = {};
+        const raw = readStorage(STORAGE_CHECK_KEY);
+        if (raw) {
+          try {
+            state = JSON.parse(raw) || {};
+          } catch (err) {
+            state = {};
+          }
+        }
+        checkboxes.forEach(function (cb) {
+          cb.checked = Boolean(state[cb.id]);
+          const row = cb.closest(".checklist-item");
+          if (row) row.classList.toggle("is-done", cb.checked);
+        });
+      }
+
+      function syncStagesButtonLabel() {
+        const visibleStages = stageDetails.filter(function (d) {
+          return !d.classList.contains("is-hidden");
+        });
+        const anyOpen = visibleStages.some(function (d) { return d.open; });
+        toggleStagesBtn.textContent = anyOpen ? "Contraer etapas" : "Expandir etapas";
+      }
+
+      function syncPlansButtonLabel() {
+        const visiblePlans = planDetails.filter(function (d) {
+          return !d.classList.contains("is-hidden");
+        });
+        const allOpen = visiblePlans.length > 0 && visiblePlans.every(function (d) { return d.open; });
+        if (visiblePlans.length === 1) {
+          togglePlansBtn.textContent = allOpen ? "Contraer plan" : "Expandir plan";
+        } else {
+          togglePlansBtn.textContent = allOpen ? "Contraer los 4 planes" : "Expandir los 4 planes";
+        }
+      }
+
+      function refreshChecklistAndProgress() {
+        const matchingCheckboxes = checkboxes.filter(function (cb) {
+          const row = cb.closest(".checklist-item");
+          return row && matchesCareer(row, activeFilter);
+        });
+
+        const total = matchingCheckboxes.length;
+        const done = matchingCheckboxes.filter(function (cb) { return cb.checked; }).length;
+        const pct = total > 0 ? Math.round((done / total) * 100) : 0;
+
+        progressText.textContent = done + " de " + total + " completadas";
+        progressPct.textContent = pct + "%";
+        progressBar.setAttribute("aria-valuenow", String(pct));
+        progressFill.style.width = pct + "%";
+
+        let anyVisibleRow = false;
+
+        stageDetails.forEach(function (group) {
+          const groupId = group.getAttribute("data-group");
+          const rows = Array.from(group.querySelectorAll(".checklist-item"));
+          let groupTotal = 0;
+          let groupDone = 0;
+          let groupShown = 0;
+
+          rows.forEach(function (row) {
+            const cb = row.querySelector('input[type="checkbox"]');
+            const matches = matchesCareer(row, activeFilter);
+            if (matches) {
+              groupTotal += 1;
+              if (cb && cb.checked) groupDone += 1;
+            }
+            const showRow = matches && !(hideCompleted && cb && cb.checked);
+            row.classList.toggle("is-hidden", !showRow);
+            if (showRow) {
+              groupShown += 1;
+              anyVisibleRow = true;
+            }
+          });
+
+          const counterEl = group.querySelector('[data-stage-counter="' + groupId + '"]');
+          if (counterEl) {
+            counterEl.textContent = groupDone + " / " + groupTotal;
+          }
+
+          group.classList.toggle("is-hidden", groupShown === 0);
+        });
+
+        const allDoneAndHidden = hideCompleted && total > 0 && !anyVisibleRow;
+        checklistDoneEmpty.classList.toggle("is-hidden", !allDoneAndHidden);
+        syncStagesButtonLabel();
+      }
+
+      function applyFilter(filter) {
+        activeFilter = filter;
+        filterBtns.forEach(function (btn) {
+          btn.setAttribute("aria-pressed", String(btn.getAttribute("data-filter") === filter));
+        });
+
+        Array.from(document.querySelectorAll("#calendar-table tbody tr")).forEach(function (row) {
+          row.classList.toggle("is-hidden", !matchesCareer(row, filter));
+        });
+
+        const calCells = Array.from(document.querySelectorAll(".month-grid td.has-event, .month-grid td.has-conflict"));
+        let activeMarchEvents = 0;
+        calCells.forEach(function (cell) {
+          const events = Array.from(cell.querySelectorAll(".cal-event"));
+          let cellVisibleEvents = 0;
+          events.forEach(function (ev) {
+            const show = matchesCareer(ev, filter);
+            ev.classList.toggle("is-hidden", !show);
+            if (show) {
+              cellVisibleEvents += 1;
+              activeMarchEvents += 1;
+            }
+          });
+          cell.classList.toggle("day-empty-filtered", cellVisibleEvents === 0);
+        });
+
+        marchEmpty.classList.toggle("is-hidden", activeMarchEvents > 0);
+        marchShell.classList.toggle("is-hidden", activeMarchEvents === 0);
+
+        Array.from(document.querySelectorAll(".format-box")).forEach(function (box) {
+          box.classList.toggle("is-hidden", !matchesCareer(box, filter));
+        });
+
+        Array.from(document.querySelectorAll(".compare-hours tbody tr")).forEach(function (row) {
+          row.classList.toggle("is-hidden", !matchesCareer(row, filter));
+        });
+
+        planDetails.forEach(function (card) {
+          const show = matchesCareer(card, filter);
+          card.classList.toggle("is-hidden", !show);
+          if (show && filter !== "all") {
+            card.open = true;
+          }
+        });
+
+        Array.from(document.querySelectorAll(".contact-card")).forEach(function (card) {
+          card.classList.toggle("is-hidden", !matchesCareer(card, filter));
+        });
+
+        refreshChecklistAndProgress();
+        syncPlansButtonLabel();
+      }
+
+      function setHideCompleted(next) {
+        hideCompleted = Boolean(next);
+        hideDoneBtn.setAttribute("aria-pressed", String(hideCompleted));
+        hideDoneBtn.textContent = hideCompleted ? "Mostrando solo pendientes" : "Ocultar completadas";
+        writeStorage(STORAGE_HIDE_DONE_KEY, hideCompleted ? "1" : "0");
+        refreshChecklistAndProgress();
+      }
+
+      applyTheme(readStorage(STORAGE_THEME_KEY) === "dark" ? "dark" : "light");
+
+      themeBtn.addEventListener("click", function () {
+        const next = htmlEl.getAttribute("data-theme") === "dark" ? "light" : "dark";
+        applyTheme(next);
+        writeStorage(STORAGE_THEME_KEY, next);
+      });
+
+      function openAllForPrint() {
+        if (!prePrintStageStates) {
+          prePrintStageStates = stageDetails.map(function (d) { return d.open; });
+          prePrintPlanStates = planDetails.map(function (d) { return d.open; });
+        }
+        stageDetails.forEach(function (d) { d.open = true; });
+        planDetails.forEach(function (d) { d.open = true; });
+      }
+
+      function restoreAfterPrint() {
+        if (prePrintStageStates) {
+          stageDetails.forEach(function (d, idx) { d.open = prePrintStageStates[idx]; });
+          prePrintStageStates = null;
+        }
+        if (prePrintPlanStates) {
+          planDetails.forEach(function (d, idx) { d.open = prePrintPlanStates[idx]; });
+          prePrintPlanStates = null;
+        }
+        syncStagesButtonLabel();
+        syncPlansButtonLabel();
+      }
+
+      printBtn.addEventListener("click", function () {
+        openAllForPrint();
+        window.print();
+      });
+
+      let prePrintStageStates = null;
+      let prePrintPlanStates = null;
+
+      window.addEventListener("beforeprint", openAllForPrint);
+      window.addEventListener("afterprint", restoreAfterPrint);
+      if (window.matchMedia) {
+        const printMql = window.matchMedia("print");
+        if (typeof printMql.addEventListener === "function") {
+          printMql.addEventListener("change", function (e) {
+            if (e.matches) openAllForPrint();
+            else restoreAfterPrint();
+          });
+        }
+      }
+
+      filterBtns.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          applyFilter(btn.getAttribute("data-filter"));
+        });
+      });
+
+      showAllFromMarchBtn.addEventListener("click", function () {
+        applyFilter("all");
+      });
+
+      hideDoneBtn.addEventListener("click", function () {
+        setHideCompleted(!hideCompleted);
+      });
+
+      showDoneInlineBtn.addEventListener("click", function () {
+        setHideCompleted(false);
+      });
+
+      toggleStagesBtn.addEventListener("click", function () {
+        const visibleStages = stageDetails.filter(function (d) {
+          return !d.classList.contains("is-hidden");
+        });
+        const anyOpen = visibleStages.some(function (d) { return d.open; });
+        visibleStages.forEach(function (d) { d.open = !anyOpen; });
+        syncStagesButtonLabel();
+      });
+
+      togglePlansBtn.addEventListener("click", function () {
+        const visiblePlans = planDetails.filter(function (d) {
+          return !d.classList.contains("is-hidden");
+        });
+        const allOpen = visiblePlans.every(function (d) { return d.open; });
+        visiblePlans.forEach(function (d) { d.open = !allOpen; });
+        syncPlansButtonLabel();
+      });
+
+      stageDetails.forEach(function (d) {
+        d.addEventListener("toggle", syncStagesButtonLabel);
+      });
+
+      planDetails.forEach(function (d) {
+        d.addEventListener("toggle", syncPlansButtonLabel);
+      });
+
+      checkboxes.forEach(function (cb) {
+        cb.addEventListener("change", function () {
+          const row = cb.closest(".checklist-item");
+          if (row) row.classList.toggle("is-done", cb.checked);
+          saveCheckState();
+          refreshChecklistAndProgress();
+        });
+      });
+
+      openResetBtn.addEventListener("click", function () {
+        if (typeof resetDialog.showModal === "function") {
+          resetDialog.showModal();
+        } else if (window.confirm("Se van a desmarcar todas las tareas guardadas. ¿Continuar?")) {
+          checkboxes.forEach(function (cb) {
+            cb.checked = false;
+            const row = cb.closest(".checklist-item");
+            if (row) row.classList.remove("is-done");
+          });
+          saveCheckState();
+          refreshChecklistAndProgress();
+        }
+      });
+
+      cancelResetBtn.addEventListener("click", function () {
+        resetDialog.close();
+      });
+
+      confirmResetBtn.addEventListener("click", function () {
+        checkboxes.forEach(function (cb) {
+          cb.checked = false;
+          const row = cb.closest(".checklist-item");
+          if (row) row.classList.remove("is-done");
+        });
+        saveCheckState();
+        refreshChecklistAndProgress();
+        resetDialog.close();
+      });
+
+      resetDialog.addEventListener("click", function (ev) {
+        const rect = resetDialog.getBoundingClientRect();
+        const inside = (
+          ev.clientX >= rect.left &&
+          ev.clientX <= rect.right &&
+          ev.clientY >= rect.top &&
+          ev.clientY <= rect.bottom
+        );
+        if (!inside) resetDialog.close();
+      });
+
+      loadCheckState();
+      hideCompleted = readStorage(STORAGE_HIDE_DONE_KEY) === "1";
+      hideDoneBtn.setAttribute("aria-pressed", String(hideCompleted));
+      hideDoneBtn.textContent = hideCompleted ? "Mostrando solo pendientes" : "Ocultar completadas";
+      applyFilter(activeFilter);
+      if (window.location.search.indexOf("print=1") !== -1) {
+        stageDetails.forEach(function (d) { d.open = true; });
+        planDetails.forEach(function (d) { d.open = true; });
+      }
+    })();
+  </script>
+</body>
+</html>
