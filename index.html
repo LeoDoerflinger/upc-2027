@@ -1062,7 +1062,7 @@
     }
 
     /* Band 2: Tablet and small laptop (<= 980px) */
-    @media (max-width: 980px) {
+    @media screen and (max-width: 980px) {
       .header-grid {
         grid-template-columns: 1fr;
         gap: 1rem;
@@ -1083,7 +1083,7 @@
     }
 
     /* March grid reflows into active-day agenda before cells cramp (<= 840px) */
-    @media (max-width: 840px) {
+    @media screen and (max-width: 840px) {
       .month-grid,
       .month-grid tbody,
       .month-grid tr {
@@ -1141,7 +1141,7 @@
     }
 
     /* Data tables reflow into stacked cards where columns start squeezing (<= 840px) */
-    @media (max-width: 840px) {
+    @media screen and (max-width: 840px) {
       #calendar-table,
       #calendar-table tbody,
       .compare-hours table,
@@ -1315,7 +1315,7 @@
     }
 
     /* Band 3: Phone (<= 680px) */
-    @media (max-width: 680px) {
+    @media screen and (max-width: 680px) {
       body {
         font-size: 15px;
         padding-bottom: calc(74px + env(safe-area-inset-bottom, 0px));
@@ -1535,6 +1535,11 @@
       .plan-card.is-hidden,
       .checklist-group.is-hidden {
         display: block !important;
+      }
+
+      .state-box,
+      .state-box.is-hidden {
+        display: none !important;
       }
 
       .alerts-list {
